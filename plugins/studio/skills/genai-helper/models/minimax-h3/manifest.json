@@ -1,0 +1,74 @@
+{
+  "id": "minimax-h3",
+  "label": "MiniMax H3 Prompt Optimizer",
+  "targetLabel": "MiniMax H3",
+  "description": "Reviewed workflow-aware prompt-planning knowledge for MiniMax H3 video recipes.",
+  "version": "2.0.0",
+  "status": "reviewed",
+  "runtimeFile": "runtime.md",
+  "workflowRuntimeFiles": {
+    "minimax-h3-local-t2va": ["modes/t2va.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/t2va.md"],
+    "fasth3-local-t2va": ["modes/t2va.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/t2va.md"],
+    "minimax-h3-local-i2va": ["modes/i2va.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/keyframes.md"],
+    "fasth3-local-i2va": ["modes/i2va.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/keyframes.md"],
+    "minimax-h3-local-l2va": ["modes/l2va.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/keyframes.md"],
+    "minimax-h3-local-fl2va": ["modes/fl2va.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/keyframes.md"],
+    "minimax-h3-local-ref2va": ["modes/ref2va.md", "guidance/references-retention.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/ref2va.md"],
+    "minimax-h3-local-guided": ["modes/guided.md", "guidance/references-retention.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/guided.md"],
+    "minimax-h3-local-video-continue": ["modes/continue.md", "guidance/references-retention.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/editing.md"],
+    "minimax-h3-local-video-inpaint": ["modes/inpaint.md", "guidance/references-retention.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/editing.md"],
+    "minimax-h3-local-pose-control": ["modes/pose-control.md", "guidance/references-retention.md", "guidance/cinematography.md", "guidance/motion-and-physics.md", "guidance/audio-dialogue-text.md", "guidance/temporal-continuity.md", "guidance/validation.md", "examples/control.md"]
+  },
+  "supportsVisualContext": true,
+  "applicableModes": ["video"],
+  "modeLabels": {
+    "video": "Improve video prompt · MiniMax H3"
+  },
+  "sources": [
+    {
+      "name": "MiniMax H3 portable prompt-writing skill",
+      "authority": "primary",
+      "version": "reviewed-2026-09-29",
+      "url": "https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/SKILL.md",
+      "sha256": "A7000443588CA3F145E3B3FD8900F14E0325DC460BD811268FAC89A9DC8E56D0"
+    },
+    {
+      "name": "MiniMax H3 base prompt guide",
+      "authority": "primary",
+      "version": "reviewed-2026-09-29",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md",
+      "sha256": "2CFEBC096A6E08370F288D468D90B60F7F9BCB938F94BF090816E910E48E75FC"
+    },
+    {
+      "name": "MiniMax H3 Ref2VA prompt guide",
+      "authority": "primary",
+      "version": "reviewed-2026-09-29",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md",
+      "sha256": "1E574F356716AD55612247FFB7BBCCBCDB484AD96599D63C7DCA1AF186B1FAB7"
+    },
+    {
+      "name": "H3 Prompt Composer",
+      "authority": "secondary",
+      "version": "reviewed-2026-09-30",
+      "url": "https://github.com/BMB12d3/minimax-h3-prompt-composer"
+    },
+    {
+      "name": "ComfyUI MiniMax H3 Prompt Writer",
+      "authority": "secondary",
+      "version": "reviewed-2026-09-30",
+      "url": "https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer"
+    },
+    {
+      "name": "ComfyUI MiniMax H3-Promptor",
+      "authority": "secondary",
+      "version": "reviewed-2026-09-30",
+      "url": "https://github.com/1038lab/ComfyUI-MiniMax-H3-Promptor"
+    },
+    {
+      "name": "MiniMax H3 optimizer research handoff",
+      "authority": "secondary",
+      "version": "2026-09-29",
+      "url": "local-research:MiniMax-H3-StoryBuilder-prompt-optimizer-research.md"
+    }
+  ]
+}

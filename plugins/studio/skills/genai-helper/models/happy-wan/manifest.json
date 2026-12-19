@@ -1,0 +1,30 @@
+{
+  "id": "happy-wan",
+  "label": "Happy Wan Prompt Optimizer",
+  "targetLabel": "Happy Wan",
+  "description": "Reviewed prompt-planning knowledge for Happy Wan and Happy Wan Prime video recipes.",
+  "version": "1.0.0",
+  "status": "reviewed",
+  "runtimeFile": "runtime.md",
+  "supportsVisualContext": true,
+  "applicableModes": [
+    "video"
+  ],
+  "modeLabels": {
+    "video": "Improve video prompt · Happy Wan"
+  },
+  "sources": [
+    {
+      "name": "HappyWan video generation prompt guide (Alibaba Cloud Model Studio)",
+      "authority": "primary",
+      "version": "page updated 2026-12-11, reviewed 2026-12-19",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/happywan-video-generation-prompt-guide"
+    },
+    {
+      "name": "Theoretically Media newsletter \"The HappyWan Master Prompt Guide\" (field notes on model behaviour only; no workflow or wording taken over)",
+      "authority": "secondary",
+      "version": "2026-12-14, reviewed 2026-12-19",
+      "url": ""
+    }
+  ]
+}

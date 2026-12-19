@@ -1,0 +1,28 @@
+{
+  "id": "seedance-2",
+  "label": "Seedance 2 Prompt Craft",
+  "targetLabel": "Seedance 2",
+  "description": "Reference-aware prompt-planning knowledge for Seedance 2.0, Fast, and Mini video recipes.",
+  "version": "1.0.0",
+  "status": "reviewed",
+  "runtimeFile": "runtime.md",
+  "supportsVisualContext": true,
+  "applicableModes": ["video"],
+  "modeLabels": {
+    "video": "Improve video prompt · Seedance 2"
+  },
+  "sources": [
+    {
+      "name": "StoryBuilder Higgsfield Seedance 2.0 schema export",
+      "authority": "primary",
+      "version": "2026-08-14",
+      "url": "mcp/higgsfield-lighttable-mcp-export-14-08-2026/schemas/normalized/seedance_2_0.json"
+    },
+    {
+      "name": "StoryBuilder OpenArt Seedance 2 model-mode export",
+      "authority": "primary",
+      "version": "2026-08-11",
+      "url": "mcp/openart-lighttable-mcp-export-2026-08-11/model-mode-index.json"
+    }
+  ]
+}

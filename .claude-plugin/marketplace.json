@@ -1,0 +1,12 @@
+{
+  "name": "mediavibe",
+  "owner": { "name": "MediaVibe" },
+  "metadata": { "description": "Agent plugins for the MediaVibe Creative suite." },
+  "plugins": [
+    {
+      "name": "studio",
+      "source": "./plugins/studio",
+      "description": "MediaVibe Studio skills: director, GenAI helper, sheets, cinematic image prompts and 3DNux games."
+    }
+  ]
+}

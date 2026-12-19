@@ -1,0 +1,20 @@
+{
+  "id": "seedance-2-5",
+  "label": "Seedance 2.5 Prompt Optimizer",
+  "targetLabel": "Seedance 2.5",
+  "description": "Reviewed prompt-planning knowledge for Seedance 2.5 video recipes.",
+  "version": "2.0.1",
+  "status": "reviewed",
+  "runtimeFile": "runtime.md",
+  "supportsVisualContext": true,
+  "applicableModes": ["video"],
+  "modeLabels": {
+    "video": "Improve video prompt · Seedance 2.5"
+  },
+  "source": {
+    "name": "sd25-pe",
+    "version": "0.1.1",
+    "url": "https://arkdocs-en.tos-ap-southeast-1.volces.com/skills/",
+    "sha256": "EC77264F589B0AC0B5620964F47CC046C292D9A14706C234067645DFD3547601"
+  }
+}

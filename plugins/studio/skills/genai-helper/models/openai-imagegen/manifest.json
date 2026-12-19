@@ -1,0 +1,21 @@
+{
+  "id": "openai-imagegen",
+  "label": "GPT Image 2 Prompt Craft",
+  "targetLabel": "GPT Image 2",
+  "description": "Reference-aware image creation and editing guidance distilled from OpenAI's official imagegen skill.",
+  "version": "1.0.0",
+  "status": "reviewed",
+  "runtimeFile": "runtime.md",
+  "supportsVisualContext": true,
+  "applicableModes": ["image-create", "image-edit"],
+  "modeLabels": {
+    "image-create": "Improve image create prompt · GPT Image 2",
+    "image-edit": "Improve image edit prompt · GPT Image 2"
+  },
+  "source": {
+    "name": "OpenAI imagegen prompting principles",
+    "version": "49f948faa9258a0c61caceaf225e179651397431",
+    "url": "https://github.com/openai/skills/blob/main/skills/.system/imagegen/references/prompting.md",
+    "sha256": "E547FF9FE8E0DE8E844C70A550E0B66E0F72323307E5ACD0E562678F10EB0DB2"
+  }
+}

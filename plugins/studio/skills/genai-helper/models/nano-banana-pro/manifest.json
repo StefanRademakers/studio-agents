@@ -1,0 +1,39 @@
+{
+  "id": "nano-banana-pro",
+  "label": "Nano Banana Pro Prompt Craft",
+  "targetLabel": "Nano Banana Pro",
+  "description": "Reference-aware create and edit prompt knowledge for Nano Banana Pro, distilled from official Google and OpenAI guidance plus reviewed community practice.",
+  "version": "1.0.0",
+  "status": "reviewed",
+  "runtimeFiles": {
+    "image-create": "image-create.md",
+    "image-edit": "image-edit.md"
+  },
+  "supportsVisualContext": true,
+  "applicableModes": ["image-create", "image-edit"],
+  "modeLabels": {
+    "image-create": "Improve image create prompt · Nano Banana Pro",
+    "image-edit": "Improve image edit prompt · Nano Banana Pro"
+  },
+  "sources": [
+    {
+      "name": "Google Nano Banana image generation and prompting guide",
+      "authority": "primary",
+      "version": "2026-08-26",
+      "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+    },
+    {
+      "name": "OpenAI imagegen prompting principles",
+      "authority": "primary",
+      "version": "49f948faa9258a0c61caceaf225e179651397431",
+      "url": "https://github.com/openai/skills/blob/main/skills/.system/imagegen/references/prompting.md",
+      "sha256": "E547FF9FE8E0DE8E844C70A550E0B66E0F72323307E5ACD0E562678F10EB0DB2"
+    },
+    {
+      "name": "social-media-skills Nano Banana prompt craft",
+      "authority": "secondary",
+      "version": "1.0.0",
+      "url": "https://github.com/social-media-skills/skills/blob/main/skills/nano-banana/SKILL.md"
+    }
+  ]
+}

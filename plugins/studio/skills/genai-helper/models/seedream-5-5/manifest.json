@@ -1,0 +1,19 @@
+{
+  "id": "seedream-5-5",
+  "label": "Seedream 5.5 Prompt Craft",
+  "targetLabel": "Seedream 5.5",
+  "description": "Reference-aware creation and targeted editing guidance for ByteDance Seedream 5.5.",
+  "version": "1.0.0",
+  "status": "reviewed",
+  "runtimeFile": "runtime.md",
+  "supportsVisualContext": true,
+  "applicableModes": ["image-create", "image-edit"],
+  "modeLabels": {
+    "image-create": "Improve image create prompt · Seedream 5.5",
+    "image-edit": "Improve image edit prompt · Seedream 5.5"
+  },
+  "sources": [
+    { "name": "ByteDance Seedream 5.5 examples", "authority": "primary", "version": "reviewed-2026-11-16", "url": "https://seed.bytedance.com/en/seedream5_5" },
+    { "name": "BytePlus Seedream 5.5 developer guide", "authority": "primary", "version": "reviewed-2026-11-16", "url": "https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5" }
+  ]
+}
