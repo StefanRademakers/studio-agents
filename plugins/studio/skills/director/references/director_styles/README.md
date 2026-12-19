@@ -30,6 +30,7 @@ These are **reference modules**, not standalone skills. The host agent never loa
 | [18_malick.md](18_malick.md) | Terrence Malick 泰伦斯·马力克 | Available light, wide wandering handheld at magic hour, whispered voice-over, associative montage |
 | [19_michael_mann.md](19_michael_mann.md) | Michael Mann 迈克尔·曼 | Urban night as a cold luminous field, professional competence, loneliness as architecture |
 | [20_coen_brothers.md](20_coen_brothers.md) | Coen Brothers 科恩兄弟 | Deadpan geometric dark comedy, wide low-mounted moves, fate as a flat joke |
+| [21_guy_ritchie.md](21_guy_ritchie.md) | Guy Ritchie | Ensemble crime caper told by a wry narrator, wide lens in the face, name-card introductions, music-led cutting |
 
 ## Module structure
 
@@ -57,11 +58,11 @@ Two sections carry most of the practical weight:
 - **反例 / What this lens is NOT** names the adjacent style each director gets confused with and states the mechanical difference. Kubrick and Fincher are both cold and controlled — one presses people into architecture with a wide lens and one-point perspective, the other isolates them as specimens with long-lens compression. That distinction is what makes an overlay produce a different film rather than a different adjective.
 - **风格参数 / Style parameters** is a YAML block the main skill reads directly: lens kit in mm, preferred and forbidden camera moves, motion budget, shot-size bias, composition patterns, key quality and ratio, palette, average shot length, transition bias, sound policy, performance register, aspect bias, AI clip duration and prompt bias, and the negative-prompt additions that style requires.
 
-Every module ends by directing the **same** control scene — a person stands at a closed apartment door holding something they intend to give away, hesitates, and leaves without knocking — so the twenty files can be read side by side as twenty answers to one question.
+Every module ends by directing the **same** control scene — a person stands at a closed apartment door holding something they intend to give away, hesitates, and leaves without knocking — so the files can be read side by side as answers to one question.
 
 ## See it in action
 
-[example_comparisons.md](example_comparisons.md) takes a single scene and treats it under eight lenses back to back, with a matrix of what each one changes and a "choosing a lens" table covering all twenty. Load it at Step 4 whenever a lens has to be chosen — the user named two directors, or named none and wants to see what an overlay concretely buys. Every figure in it is quoted from a module; where they disagree, the module wins.
+[example_comparisons.md](example_comparisons.md) takes a single scene and treats it under eight lenses back to back, with a matrix of what each one changes and a "choosing a lens" table covering every module. Load it at Step 4 whenever a lens has to be chosen — the user named two directors, or named none and wants to see what an overlay concretely buys. Every figure in it is quoted from a module; where they disagree, the module wins.
 
 ## How the main skill uses these
 
@@ -81,6 +82,8 @@ Only one style is active at a time. If a user names two, pick the one that bette
 Create `NN_<slug>.md` in this directory using the section structure above, with a complete `风格参数` YAML block and the shared worked-example scene. Then register it in `SKILL.md` (frontmatter description, intake enum, Step 4 list), the table above, and the top-level `README.md` tables. Add an eval case that proves the overlay changes camera, palette, pacing, or sound versus the unstyled baseline, plus a copyright-safety assertion. Full instructions: [../../CONTRIBUTING.md](../../CONTRIBUTING.md).
 
 The numbered prefix controls sort order; pick the next available number.
+
+Modules 01-20 come from the upstream skill and are bilingual (Chinese headings and commentary, English parameters and prompts). From 21 on, modules are written in English only, with English headings in the same order: `Lens in one line`, `When to use it`, `What this lens is NOT`, `Core style keywords`, `Narrative method`, `Camera language`, `Lighting and colour`, `Editing rhythm`, `Sound and music`, `Character and performance`, `Style parameters`, `Transferable shot checklist`, `Prompt templates`, `Worked example`, and a closing `Sources` list. The main skill reads the `Style parameters` block and the prompt templates the same way in both.
 
 Three conventions the twenty existing modules already follow, so a new one does not have to be special-cased:
 

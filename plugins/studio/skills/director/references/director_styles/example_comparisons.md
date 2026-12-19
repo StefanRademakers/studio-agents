@@ -1,6 +1,6 @@
 # One scene, eight lenses
 
-Every style module in this directory directs the **same** control scene, so the twenty files can be read as twenty answers to one question. This file lines eight of them up side by side.
+Every style module in this directory directs the **same** control scene, so the files can be read as answers to one question. This file lines eight of them up side by side.
 
 Read it to feel what a style overlay actually changes — blocking, shot count, lens, light, palette, sound, and the prompt that comes out the other end — and what it does not: the dramatic situation, the continuity discipline, and the requirement that every shot earn its place.
 
@@ -124,6 +124,7 @@ Work backwards from what the scene is actually about, not from which director yo
 | Suspense built from what the audience knows | Hitchcock |
 | Ornate cruelty that the frame refuses to condemn | Park Chan-wook |
 | A social ladder climbed by talking, and the fall at the top | Scorsese |
+| Several crews after one object, told fast by someone enjoying it | Guy Ritchie |
 | A structure the audience has to solve while it runs | Nolan |
 
 Two rules. **One lens at a time** — mixing produces incoherence, not fusion. And a lens is a starting position, not a cage: the module gives you the defaults, the scene tells you which one to break.

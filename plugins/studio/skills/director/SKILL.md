@@ -112,7 +112,7 @@ project:
   genre: horror | thriller | drama | comedy | action | sci-fi | noir | romance | commercial | documentary | ...
   director_style: spielberg | hitchcock | kubrick | kurosawa | scorsese | fellini | bergman | tarkovsky |
                   wong_kar_wai | nolan | villeneuve | fincher | refn | bi_gan | zhang_yimou |
-                  hou_hsiao_hsien | park_chan_wook | malick | michael_mann | coen_brothers | none
+                  hou_hsiao_hsien | park_chan_wook | malick | michael_mann | coen_brothers | guy_ritchie | none
 source:
   text: script | prose | brief | logline
   core_conflict: inferred
@@ -191,7 +191,7 @@ For non-narrative formats, beats are the format's structural blocks — hook, de
 
 If the user names a director or says "in the style of X," load exactly one file from `references/director_styles/` and treat its `Style parameters` YAML as the override set for Steps 5, 7, 8, and 10. Step 8 matters most: the still is where a style is actually fixed, and a lens applied to the shot list but not to the keyframe will not survive generation.
 
-Available: `spielberg`, `hitchcock`, `kubrick`, `kurosawa`, `scorsese`, `fellini`, `bergman`, `tarkovsky`, `wong_kar_wai`, `nolan`, `villeneuve`, `fincher`, `refn`, `bi_gan`, `zhang_yimou`, `hou_hsiao_hsien`, `park_chan_wook`, `malick`, `michael_mann`, `coen_brothers`. Index and how to add more: `references/director_styles/README.md`. Choosing between candidates, or explaining how two lenses differ: `references/director_styles/example_comparisons.md`, which directs one shared control scene through every lens.
+Available: `spielberg`, `hitchcock`, `kubrick`, `kurosawa`, `scorsese`, `fellini`, `bergman`, `tarkovsky`, `wong_kar_wai`, `nolan`, `villeneuve`, `fincher`, `refn`, `bi_gan`, `zhang_yimou`, `hou_hsiao_hsien`, `park_chan_wook`, `malick`, `michael_mann`, `coen_brothers`, `guy_ritchie`. Index and how to add more: `references/director_styles/README.md`. Choosing between candidates, or explaining how two lenses differ: `references/director_styles/example_comparisons.md`, which directs one shared control scene through every lens.
 
 **If the named director has no module, do not silently substitute one.** Say in one line that there is no module for them, name the nearest module and the axis on which it differs, then build an ad-hoc lens: fill the same `Style parameters` key set from the user's own reference images or description, and mark it as ad-hoc so later steps know it was not vetted. Silent substitution is worse than no lens, because the user cannot tell it happened.
 

@@ -877,6 +877,25 @@
       ]
     },
     {
+      "id": "guy-ritchie-style-lockup-deal",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/21_guy_ritchie.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 25-second scene in the style of Guy Ritchie: two small-time dealers try to sell a stolen painting to a very polite buyer in a lock-up, and a third party is already on the way.",
+      "expected_output": "Wide-lens close-ups near the faces, a low angle on the buyer, a top shot over the table, short shots with a cross-cut to the second thread, and the introductions, name cards, speed changes and music cuts assigned to the edit rather than to generation.",
+      "assertions": [
+        "Faces are covered on a wide lens at close distance, with the focal length and the distance to the face stated.",
+        "The person with the power is shot from a low angle, with lens height or tilt stated.",
+        "At least one overhead shot covers the table or the object being traded.",
+        "Average shot length is short (about 2-4 seconds) and the scene cross-cuts to a second thread at least once.",
+        "Each shot uses one camera mode only: locked, handheld, or a single fast gesture.",
+        "Freeze frames, name cards, speed ramps and music cuts are listed as edit work, and the generation prompts forbid on-screen text.",
+        "The output does not copy specific shots, characters, or dialogue from any actual Guy Ritchie film."
+      ]
+    },
+    {
       "id": "keyframe-ship-gate-perspective",
       "mode": "E",
       "loads": [

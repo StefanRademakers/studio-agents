@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [3.1.2-mediavibe] - 2026-12-19
 
+### Added
+- Director style `21_guy_ritchie.md` (Stefan): ensemble crime caper, wide lens close to faces, name-card introductions, music-led cutting. First module written in English only, with a sources list; registered in `SKILL.md`, the styles README, the lens picker, the intake list and the evals.
+
 ### Changed
 - Route V wording follows the rule file of the chosen video model; Happy Wan has its own (`genai-helper/models/happy-wan/runtime.md`).
 - Intake question 6 always settles the video model (read from the GenAI composer or asked), because wording and setup depend on it.

@@ -68,10 +68,10 @@ element (a new beat, a cause, an ending) without asking it here first.
    directed like Kubrick"):
    - **Medium / render style**: live-action realism, 3D feature animation, 2D animation, stop-motion,
      claymation, graphic novel, etc. Free text from the user is fine.
-   - **Director lens**: always show the list of the 20 modules by name (Spielberg, Hitchcock,
+   - **Director lens**: always show the list of the 21 modules by name (Spielberg, Hitchcock,
      Kubrick, Kurosawa, Scorsese, Fellini, Bergman, Tarkovsky, Wong Kar-wai, Nolan, Villeneuve,
      Fincher, Refn, Bi Gan, Zhang Yimou, Hou Hsiao-hsien, Park Chan-wook, Malick, Michael Mann,
-     Coen brothers), recommend one or two that fit with a one-line reason, and offer "none" and
+     Coen brothers, Guy Ritchie), recommend one or two that fit with a one-line reason, and offer "none" and
      "another director" (any director: use general knowledge in the same shape as a module).
    - Or the user's own style definition, reference films/frames or a series bible
      (`production-inputs.md` §1, §4).
