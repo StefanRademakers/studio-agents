@@ -91,6 +91,12 @@ camera:
   height: "锁定在层高的一半（2.8-3.2m 层高对应 1.4-1.6m），天花与地面的收拢楔形才上下对称；或 0.5-0.8m 低位跟随。一场戏内高度不变"
 shot_size_bias: ["symmetrical wide with strong vanishing point", "frontal medium on the centre axis", "overhead insert of floor pattern or object", "long-held frontal close-up", "extreme wide of the empty space"]
 composition: ["one-point perspective, vanishing point at frame centre", "bilateral symmetry or exact mirroring", "subject riding the centre axis", "corridor/room as a compressing funnel", "flat frontal planes stacked in depth"]
+depth:
+  depth_of_field: "deep, everything sharp front to back; no shallow focus, no bokeh"
+  foreground: "none in front of the subject; the walls, floor and ceiling of the corridor are the near plane"
+  layers: "flat frontal planes stacked along one vanishing point"
+  focus: "fixed; no rack focus"
+  basis: "from the module"
 lighting:
   key_quality: hard
   key_ratio: "2:1，压迫最强处可到 1.5:1"

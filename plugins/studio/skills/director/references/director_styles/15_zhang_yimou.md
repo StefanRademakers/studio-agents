@@ -96,6 +96,12 @@ camera:
   height: "eye level 1.6m locked, or 90-degree overhead; 中间高度不用"
 shot_size_bias: ["extreme wide with the color field", "wide symmetrical", "overhead pattern shot", "medium close-up of the single break", "insert on the colored material"]
 composition: ["single-hue field filling 60-80% of frame", "grid of repeating units with one break", "one-point perspective through a courtyard or gallery", "overhead figures as graphic points", "one saturated accent against skin and black hair"]
+depth:
+  depth_of_field: "deep; every repeating unit sharp; no shallow focus"
+  foreground: "an element of the same hue or the same repeating unit in the near plane (fabric, a lantern, a row end), kept sharp"
+  layers: "a grid or one-point perspective receding through courtyard and gallery"
+  focus: "fixed"
+  basis: "depth of field from the module; foreground house default (the module is silent)"
 lighting:
   key_quality: hard
   key_ratio: "3:1 外景日光；6:1-8:1 灯笼阵夜内景"

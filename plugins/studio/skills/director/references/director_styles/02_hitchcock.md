@@ -90,6 +90,12 @@ camera:
   height: "眼平为主；命运节拍升到 3-6 米俯拍，威胁节拍降到 0.3-0.6 米"
 shot_size_bias: ["extreme close-up on the object", "close-up reaction", "point-of-view medium", "obstructed medium two-shot", "one wide as the room map"]
 composition: ["foreground obstruction 20-35% of frame", "frame within frame via door/stair/window", "geometric shadow cast across the wall", "negative space where the threat will enter", "eyeline axis shared across three shots"]
+depth:
+  depth_of_field: "shallow on the 100-135mm gaze shots, so the obstruction is a soft dark shape and the watched thing is sharp; moderate on the 28mm room map"
+  foreground: "an obstruction filling 20-35% of the frame: door edge, stair rail, curtain, a shoulder"
+  layers: "two to three; the known danger sits behind the obstruction or at the frame edge"
+  focus: "fixed on what is being watched"
+  basis: "foreground from the module; depth of field house default (the module is silent)"
 lighting:
   key_quality: hard
   key_ratio: "4:1"

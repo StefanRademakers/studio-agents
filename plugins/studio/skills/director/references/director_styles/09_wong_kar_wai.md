@@ -93,6 +93,12 @@ camera:
   height: "chest to shoulder, often from a corner or across an obstruction, rarely level with the eyes"
 shot_size_bias: [medium close-up, close-up of hands and objects, obstructed medium, over-shoulder, extreme close-up]
 composition: [foreground obstruction in every frame, subject pushed to frame edge, frame within frame via door or window, mirror or glass reflection, head cropped at top]
+depth:
+  depth_of_field: "shallow: the obstruction and the neon behind are soft, the face or a hand is sharp"
+  foreground: "always something in the way: door frame, railing, glass, a kettle, the back of a head"
+  layers: "obstruction / subject pushed to the frame edge / smeared city light"
+  focus: "handheld and searching; a brief miss is kept"
+  basis: "foreground from the module; depth of field house default (the module is silent)"
 lighting:
   key_quality: hard
   key_ratio: "6:1 to 10:1"

@@ -92,6 +92,12 @@ camera:
   height: "exact eye level or 10cm above, repeatable to the centimetre"
 shot_size_bias: [medium close-up, close-up, medium from a surveillance position, insert on hands and documents, wide only to establish geometry once]
 composition: [subject isolated by shallow depth at f/2-f/2.8, background compressed into unreadable color blocks, framing through glass or a door gap, exact horizontal and vertical alignment, subject placed on a third with dead space where the threat would be]
+depth:
+  depth_of_field: "shallow, f/2-f/2.8 on 85-135mm: the background is recognisable but not readable"
+  foreground: "clean; frame through glass or a door gap, but nothing soft drifting across the lens"
+  layers: "subject isolated from compressed blocks of colour"
+  focus: "fixed and exact; no visible bokeh balls"
+  basis: "from the module"
 lighting:
   key_quality: mixed
   key_ratio: "4:1 to 6:1"

@@ -877,6 +877,46 @@
       ]
     },
     {
+      "id": "jeunet-style-lost-glove",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/22_jeunet.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 30-second scene in the style of Jean-Pierre Jeunet: a shy florist finds a single lost glove on her counter and decides to return it to its owner without ever being seen.",
+      "expected_output": "Centred wide-lens portraits close to the face with the camera slightly above or below eye level, a two-colour palette with golden skin built into the set, a likes-and-dislikes introduction in tactile close-ups, a chain of cause and effect one shot per link, and narration, close foley and music assigned to the edit.",
+      "assertions": [
+        "Faces are covered on a very wide lens (about 14-27mm) at close distance, centred in frame, with focal length and distance stated.",
+        "Camera height is stated as slightly above or slightly below eye level rather than level, and depth of field is deep.",
+        "The palette is limited to two dominant colours plus golden skin, with blue excluded or reduced to one deliberate object, and is placed in walls, props or wardrobe.",
+        "A character is introduced by small likes or dislikes shown as tactile close-ups of about one to two seconds.",
+        "The secret plan plays as a chain of cause and effect with one shot per link.",
+        "Each shot has one clean camera move (push-in, crane or track) and no handheld.",
+        "Narration, enlarged small sounds and music are listed as edit work.",
+        "The output does not copy specific shots, characters, or dialogue from any actual Jeunet film."
+      ]
+    },
+    {
+      "id": "demme-style-parole-interview",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/23_demme.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 40-second scene in the style of Jonathan Demme: a young social worker interviews a much older prisoner who decides, halfway through, to tell her the truth.",
+      "expected_output": "Coverage that starts in a two-shot or angled over-the-shoulder and steps to matched close-ups with the eyes straight into the lens only when the prisoner opens up, camera height set by power, a held listening close-up, a warm face against a darker cooler institutional background, and at least one bystander with business of their own.",
+      "assertions": [
+        "The scene opens in conventional coverage (two-shot or over-the-shoulder at an angle) and not in a lens-look close-up.",
+        "Close-ups with the eyeline directly into the lens begin at a named turning point in the scene, and the two close-ups are matched in size and lens.",
+        "The close-up lens is a portrait focal length (about 50-85mm) with distance stated, and faces are undistorted.",
+        "Camera height differs by power between the two characters and is stated.",
+        "At least one close-up holds on the listener rather than the speaker for five seconds or more.",
+        "A bystander (a guard, a clerk) is given a small action or look of their own.",
+        "Generation prompts state that the eyes stay on the lens for the whole clip and forbid smiling at camera.",
+        "The output does not copy specific shots, characters, or dialogue from any actual Demme film."
+      ]
+    },
+    {
       "id": "guy-ritchie-style-lockup-deal",
       "mode": "D",
       "loads": [

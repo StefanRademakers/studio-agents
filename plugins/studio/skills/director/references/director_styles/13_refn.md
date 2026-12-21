@@ -93,6 +93,12 @@ camera:
   height: "chest height, perpendicular to the wall, subject's centre line exactly on frame centre"
 shot_size_bias: [medium frontal, close-up frontal portrait, wide frontal of the room as a stage, overhead, extreme close-up on hands]
 composition: [absolute bilateral symmetry, flat frontal plane with no depth cues, subject dead centre, colour split into two hard-edged halves, large areas of pure black as material]
+depth:
+  depth_of_field: "moderate; the image is a flat frontal plane, so focus separation is not used"
+  foreground: "none; foreground obstruction is forbidden"
+  layers: "one plane, with pure black as material"
+  focus: "fixed"
+  basis: "from the module"
 lighting:
   key_quality: hard
   key_ratio: "8:1 to 12:1"

@@ -91,6 +91,12 @@ camera:
   height: "眼平游动为主；垂直事件时升到 2.5-4m 让人群变成图案"
 shot_size_bias: ["wide of the whole procession", "frontal close-up of a single strange face", "medium tracking through bodies", "over-shoulder past a foreground passer-by", "high angle turning the crowd into a pattern"]
 composition: ["figures entering continuously from both frame edges", "foreground passers-by occupying 10-30%", "reframed every 2-3 seconds, never settled", "one vertical event lifting someone above the crowd", "direct address to the lens"]
+depth:
+  depth_of_field: "as shallow as an 18-32mm lens allows (f/2-f/2.8) so the nearest passer-by is soft and the face is sharp"
+  foreground: "passers-by crossing close to the lens, filling 10-30% of the frame"
+  layers: "a procession: near crossing / faces / the crowd and backlit haze behind"
+  focus: "drifts with the reframing; settles on a face every two to three seconds"
+  basis: "foreground from the module; depth of field house default (the module is silent)"
 lighting:
   key_quality: mixed
   key_ratio: "4:1，阴影保留细节"

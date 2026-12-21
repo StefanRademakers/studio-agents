@@ -94,6 +94,12 @@ camera:
   height: "continuously variable 0.3-1.8m, never settles"
 shot_size_bias: ["close insert on hands and objects", "medium close following just off a shoulder", "wide with a figure small against sky", "low angle through grass or foliage", "back-of-head follow"]
 composition: ["huge foreground element with the horizon behind it", "sun in frame behind the subject", "figure entering or leaving frame constantly", "no symmetry, no centred subject", "sky occupying the upper half"]
+depth:
+  depth_of_field: "natural light wide open on 14-28mm: shallow at 30-90 cm, deep beyond"
+  foreground: "a huge near element (a hand, grass, cloth) with the horizon behind it"
+  layers: "near texture / figure moving through / sun and sky"
+  focus: "searching; a brief miss and refocus is kept"
+  basis: "foreground and focus from the module; depth of field house default (the module is silent)"
 lighting:
   key_quality: soft
   key_ratio: "2:1 to 3:1"

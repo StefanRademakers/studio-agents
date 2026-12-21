@@ -92,6 +92,12 @@ camera:
   height: "眼平或略低；泥地段落降到 0.6-0.9m 让泥水进入前景"
 shot_size_bias: ["extreme wide with figures under 1/6 frame height", "long-lens compressed group band", "close-up on a wet exhausted face", "insert of feet in mud", "medium of the body in stance"]
 composition: ["lateral bands stacked by long-lens compression", "triangular or wedge formation pointing at the conflict", "high ground versus low ground as class information", "weather layer between camera and subject", "figure isolated against an open sky or field"]
+depth:
+  depth_of_field: "deep within long-lens compression (stop the 100-250mm down); no soft-background portraits"
+  foreground: "a weather layer between camera and subject: rain, wind-blown dust, mud at a low camera"
+  layers: "lateral bands stacked by compression"
+  focus: "fixed"
+  basis: "from the module"
 lighting:
   key_quality: hard
   key_ratio: "6:1 或更高"

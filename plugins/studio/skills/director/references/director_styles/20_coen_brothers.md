@@ -95,6 +95,12 @@ camera:
   height: "0.4-0.6m tilted up 10-15 degrees for the running moves; dead-frontal eye level 1.6m, axis level, for the deadpan holds"
 shot_size_bias: ["dead-frontal medium", "wide with subject centred in a flat landscape or wall", "low-angle wide with ceiling and floor both in frame", "extreme close-up as punctuation", "90-degree overhead insert"]
 composition: ["subject dead centre with a door, window or sign behind the head like a halo", "wide-angle with both ceiling and floor visible", "the object of value at exact frame centre", "flat institutional wall as backdrop", "two people square-on at social distance, neither adjusting"]
+depth:
+  depth_of_field: "deep, everything sharp, including on 14-21mm close to a face; no shallow focus"
+  foreground: "one ordinary object in the near plane (a desk bell, a phone, a hat on a counter), kept sharp"
+  layers: "flat institutional wall close behind; ceiling and floor both visible"
+  focus: "fixed"
+  basis: "depth of field from the module; foreground house default (the module is silent)"
 lighting:
   key_quality: hard
   key_ratio: "3:1 室内；8:1 夜外景"

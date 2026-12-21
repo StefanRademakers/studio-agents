@@ -107,6 +107,12 @@ camera:
   height: "0.9-1.2 m tilted up 10-20 degrees for heavies; eye level for line-ups; 90-degree overhead for tables"
 shot_size_bias: ["wide-angle close-up", "low-angle medium", "group line-up wide", "overhead insert", "extreme close-up on an object or a hand"]
 composition: ["face large in a wide lens with the room readable behind", "three to six people square-on across the frame", "boss centred and low-angled with the ceiling in frame", "table top shot with the valuable object at centre", "each crew identified by wardrobe tone"]
+depth:
+  depth_of_field: "deep on 18-25mm: the face is large and the room behind stays readable"
+  foreground: "the face itself is the near plane; on tables and line-ups add a shoulder, a glass or a hand at the frame edge"
+  layers: "face / room / a second crew or a doorway behind"
+  focus: "fixed; never a dreamy rack focus"
+  basis: "depth of field from the module; added foreground house default (the module is silent)"
 lighting:
   key_quality: "hard practical (scrappy register) or large soft with fast fall-off (tailored register)"
   key_ratio: "6:1 to 8:1 scrappy; 4:1 to 6:1 tailored"

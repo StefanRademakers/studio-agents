@@ -94,6 +94,12 @@ camera:
   height: "eye level or extreme overhead; nothing in between"
 shot_size_bias: [extreme wide, wide, overhead, medium close-up, close-up]
 composition: [center symmetry, single strong horizon at one-eighth or seven-eighths height, human at 5-15 percent of frame height, silhouette against a lit plane, negative space as the subject]
+depth:
+  depth_of_field: "deep on the 21mm scale shots, with haze doing the separation (far plane 2-3 stops lighter); shallow on the 75mm faces"
+  foreground: "one large dark shape at a frame edge at most (a wall, a doorway, a shoulder); never clutter"
+  layers: "near silhouette / small figure / lit haze or plane"
+  focus: "fixed"
+  basis: "haze gradient from the module; foreground and depth of field on faces house default (the module is silent)"
 lighting:
   key_quality: soft
   key_ratio: "5:1 to 8:1"     # 逆光面对正面补光，不是常规主光对补光

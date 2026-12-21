@@ -7,6 +7,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [3.1.2-mediavibe] - 2026-12-19
 
 ### Added
+- `references/scriptnux.md`: a section on writing screenplay text. It sends the skill to the new `writing` query of Scriptnux (the single source for format and craft rules) and keeps a six-line summary for when no script is connected.
+- `depth` block in the style parameters of all 23 director modules (Stefan): depth of field, foreground element, layers, focus, and `basis`. Lines the module already stated are kept; where a module was silent the house default applies (a foreground element and narrow depth of field), and never against a module that forbids it. `SKILL.md` reads the block at Steps 7, 8 and 10 and uses the same default when no lens is active.
+- Director styles `22_jeunet.md` and `23_demme.md` (Stefan): Jean-Pierre Jeunet (storybook world, very wide lens on centred faces, two-colour palette, likes-and-dislikes introductions, chain reactions) and Jonathan Demme (the close-up with the eyes into the lens, earned step by step; bystanders as people; music inside the scene). English only, with sources and a note on the stills studied; registered in `SKILL.md`, the styles README, the lens picker, the intake list and the evals.
 - Director style `21_guy_ritchie.md` (Stefan): ensemble crime caper, wide lens close to faces, name-card introductions, music-led cutting. First module written in English only, with a sources list; registered in `SKILL.md`, the styles README, the lens picker, the intake list and the evals.
 
 ### Changed

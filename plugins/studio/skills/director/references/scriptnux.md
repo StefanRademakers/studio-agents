@@ -36,6 +36,26 @@ How it feeds the production run (`storyboard-production.md`):
 A long script: read `scenes` first, then only the scenes in scope. Do not pull `text` for a feature
 when the ask is one sequence.
 
+## Writing screenplay text
+
+Before you write or rewrite a scene, read the query `writing` once (`query_api {api: "scriptnux", path: "writing"}`).
+It is the one place that says how a screenplay is written and how each element is typed as Fountain in this
+app; do not work from memory and do not keep a second copy here. The short of it, for when no script is connected:
+
+- Only what can be seen and heard, in the present tense. One page is about one minute, an eighth about seven seconds.
+- Heading: `INT.` or `EXT.`, place, ` - `, time of day, in capitals. A new place or a jump in time is a new heading.
+- Action in paragraphs of four lines at most, one image each. A name in capitals at the first appearance, with an
+  age and one visible detail.
+- Name in capitals, the speech directly below; a parenthetical only when the line would be misread.
+- No camera directions, no "we see", no `CUT TO:` between scenes. Camera, lens and shots are **your** work as
+  director and go to the shot list, never into the script.
+- Each scene changes something, starts late and ends early.
+
+The order is the writer's order: one or two sentences, a short account of the story, beats on the board
+(`beat.add`), scenes with title and summary (`scene.add`, `scene.title`, `scene.summary`), then pages. Ask where
+the writer is and start there. When the pages are in: `format_check` must report nothing, `characters` and
+`locations` must show each person and place once, and `script` gives the page count against the target.
+
 ## Write (only on request, and say what you will change first)
 
 The script is the writer's. Reading is free; a change needs their ask.
@@ -61,9 +81,12 @@ The script is the writer's. Reading is free; a change needs their ask.
 
 ## Limits
 
-- One script is open at a time. Standalone Scriptnux is reachable on the desktop only; inside Studio
-  it is reachable in the browser too and loads on first use.
-- Ids of scenes and paragraphs live in `.scriptnux` files. A Fountain or FDX file gets new ids each
-  time it is opened, so matching a later rewrite works by number and text there.
+- Standalone Scriptnux can hold several scripts, each in a tab: `documents` lists them; `document.new`,
+  `document.activate` and `document.close` open, switch and close them; every other command goes to the active tab.
+  Standalone is reachable on the desktop only. Inside Studio there is one script per project (no tabs); it is
+  reachable in the browser too and loads on first use.
+- Ids of scenes and paragraphs live in `.scriptnux` files and in FDX files (Scriptnux and Final Draft 12+ write them).
+  A Fountain file gets new ids each time it is opened, so matching a later rewrite works by number and text there.
+- Saving as FDX keeps everything: what Final Draft has no place for travels in a section of Scriptnux's own.
 - Nothing links a scene to timeline markers automatically yet. The link is what you record in
   `story.json`.

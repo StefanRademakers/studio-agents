@@ -7,7 +7,7 @@ would propose; the skill only fills the gaps and says which gaps it filled.
 
 Three inputs that may be combined; the intake always offers all three.
 
-- **Director lens** from the list in `director_styles/` (21 modules), or any other director from
+- **Director lens** from the list in `director_styles/` (23 modules), or any other director from
   general knowledge, structured the same way as a module (decoupage habits, staging, lens and
   move choices, light, rhythm, what the lens is NOT). Several modules are written in Chinese:
   read them, output stays English/Dutch.

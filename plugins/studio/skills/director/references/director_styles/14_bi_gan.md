@@ -93,6 +93,12 @@ camera:
   height: "shoulder to chest, with a slight breathing rise and fall, never perfectly level"
 shot_size_bias: [medium following shot, wide traversal, over-shoulder from behind, medium close-up in passing, empty frame after the subject leaves]
 composition: [wet reflective foreground, doorway and tunnel framing as transition gates, mixed light sources within one frame, subject leaving and re-entering frame, recurring object placed at a passing point]
+depth:
+  depth_of_field: "natural: shallow when following at 1.5 m on 25mm f/3.5 (lights behind melt into discs), deep again from 3 m"
+  foreground: "wet reflective ground or glass in the near plane"
+  layers: "doorways and tunnels as gates through the depth"
+  focus: "follows the walk; lights are allowed to go soft"
+  basis: "from the module"
 lighting:
   key_quality: soft
   key_ratio: "2.5:1 to 3.5:1"

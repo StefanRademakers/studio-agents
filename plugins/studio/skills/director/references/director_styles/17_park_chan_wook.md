@@ -96,6 +96,12 @@ camera:
   height: "chest height 1.4m frontal and locked; the flourish changes height mid-move"
 shot_size_bias: ["frontal symmetrical medium", "wide showing the whole decorated room", "ornamental insert", "90-degree overhead", "medium close-up held one beat too long"]
 composition: ["at least three distinct patterns visible per interior frame", "frontal symmetry with one deliberate off-axis element", "frame within frame through a decorated doorway", "foreground lace or foliage as a scrim", "the guilty object placed at exact frame centre"]
+depth:
+  depth_of_field: "medium, f/4-f/5.6, so every pattern stays legible; never shallow for prettiness"
+  foreground: "lace, foliage or an ornate door frame as a scrim"
+  layers: "three patterns at three distances"
+  focus: "fixed"
+  basis: "from the module"
 lighting:
   key_quality: mixed
   key_ratio: "3:1 常规；8:1 暴力发生的那一颗（靠关补光而非加硬光）"

@@ -92,6 +92,12 @@ camera:
   height: "eye level, camera close to the body, occasionally low to give machinery mass"
 shot_size_bias: [medium close-up, wide tracking, extreme wide for scale, mechanism insert, over-shoulder]
 composition: [figure against oversized real structure, horizon low to give sky weight, mechanism readable in frame, two timelines matched by shape, foreground hardware giving depth]
+depth:
+  depth_of_field: "moderately shallow at 60-90 cm on the 21mm so hardware in front goes soft; deep on the 14-21mm scale shots"
+  foreground: "hardware in the near plane: a gauge, a strut, a cockpit frame"
+  layers: "near hardware / the figure / an oversized real structure behind"
+  focus: "fixed"
+  basis: "foreground from the module; depth of field house default (the module is silent)"
 lighting:
   key_quality: mixed
   key_ratio: "3:1 to 4:1"

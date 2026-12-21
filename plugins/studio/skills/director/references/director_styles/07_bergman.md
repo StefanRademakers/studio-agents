@@ -90,6 +90,12 @@ camera:
   height: "眼平，精确对齐演员瞳孔高度；全场不变"
 shot_size_bias: ["extreme close-up filling 60-80% of frame height", "two-face composition", "medium close-up at 75mm", "hands or object insert", "one wide only if the room must be established once"]
 composition: ["camera on the eyeline axis, deviation under 10 degrees", "two faces overlapping at their edges, one frontal one profile", "near-black or near-white flat background", "negative space on the side the character is avoiding", "whole face inside depth of field"]
+depth:
+  depth_of_field: "single face: stopped down to f/11-f/16 so the whole face is sharp; two faces: f/2.8-f/4 with 0.5 m between them"
+  foreground: "in two-face frames one profile in the near plane; otherwise nothing"
+  layers: "face against a near-black or near-white flat background"
+  focus: "a 1.5-2 second focus pull between two faces instead of a cut"
+  basis: "from the module"
 lighting:
   key_quality: hard
   key_ratio: "6:1，暗面不补光但保留轮廓"

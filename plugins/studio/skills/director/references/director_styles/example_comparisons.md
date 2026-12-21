@@ -125,6 +125,8 @@ Work backwards from what the scene is actually about, not from which director yo
 | Ornate cruelty that the frame refuses to condemn | Park Chan-wook |
 | A social ladder climbed by talking, and the fall at the top | Scorsese |
 | Several crews after one object, told fast by someone enjoying it | Guy Ritchie |
+| An ordinary place made enchanted: a shy schemer, a narrator, every object chosen | Jeunet |
+| The audience must feel looked at; a two-hander with unequal power, or a gathering where nobody is an extra | Demme |
 | A structure the audience has to solve while it runs | Nolan |
 
 Two rules. **One lens at a time** — mixing produces incoherence, not fusion. And a lens is a starting position, not a cage: the module gives you the defaults, the scene tells you which one to break.

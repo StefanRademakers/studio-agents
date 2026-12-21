@@ -91,6 +91,12 @@ camera:
   height: "waist to chest, level or slightly low, planted like a witness"
 shot_size_bias: [wide, medium wide, insert or detail, over-shoulder from behind, close-up]
 composition: [deep staging with three or more planes, reflective foreground, off-center or back-turned figure, vertical layering from ceiling to floor, threshold framing]
+depth:
+  depth_of_field: "deep, f/5.6-f/8 on 28-35mm; layers come from focus depth, not from cutting"
+  foreground: "reflective water, wet floor or vegetation, kept beyond 2.5 m so it stays sharp"
+  layers: "three or more planes, stacked vertically from ceiling to floor as well as in depth"
+  focus: "fixed for the whole long take"
+  basis: "from the module"
 lighting:
   key_quality: soft
   key_ratio: "2:1 to 3:1"

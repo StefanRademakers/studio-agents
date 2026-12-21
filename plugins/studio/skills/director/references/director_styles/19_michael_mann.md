@@ -95,6 +95,12 @@ camera:
   height: "eye level 1.6m, lens axis level; dash or hood height inside vehicles"
 shot_size_bias: ["wide with the standing figure 8-15% of frame height", "medium two-shot at 2-4m separation", "procedural insert on hands and equipment", "static long-lens hold at distance", "figure against glass with city reflected on the face"]
 composition: ["horizon or skyline at eye level even in interiors", "figure small against a bright lit field", "glass reflection layering city over face", "large negative space on one side", "equipment dead centre in inserts"]
+depth:
+  depth_of_field: "shallow on singles and inserts at night (city lights as soft discs); deep on the wide skyline frames"
+  foreground: "glass, a windscreen edge, a railing or a shoulder in the near plane"
+  layers: "reflection on glass / face / the lit city"
+  focus: "fixed; follows the hands in procedure inserts"
+  basis: "reflection layering from the module; foreground and depth of field house default (the module is silent)"
 lighting:
   key_quality: mixed
   key_ratio: "6:1 to 10:1 at night"

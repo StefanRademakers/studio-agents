@@ -31,6 +31,8 @@ These are **reference modules**, not standalone skills. The host agent never loa
 | [19_michael_mann.md](19_michael_mann.md) | Michael Mann 迈克尔·曼 | Urban night as a cold luminous field, professional competence, loneliness as architecture |
 | [20_coen_brothers.md](20_coen_brothers.md) | Coen Brothers 科恩兄弟 | Deadpan geometric dark comedy, wide low-mounted moves, fate as a flat joke |
 | [21_guy_ritchie.md](21_guy_ritchie.md) | Guy Ritchie | Ensemble crime caper told by a wry narrator, wide lens in the face, name-card introductions, music-led cutting |
+| [22_jeunet.md](22_jeunet.md) | Jean-Pierre Jeunet | Storybook world with an all-knowing narrator, very wide lens on centred faces, green-red-gold palette, likes-and-dislikes introductions, chain reactions |
+| [23_demme.md](23_demme.md) | Jonathan Demme | Close-ups with the eyes straight into the lens, earned step by step; every bystander a person; music played inside the scene |
 
 ## Module structure
 
@@ -56,7 +58,7 @@ Every module follows the same section order, so switching lenses is a diff and a
 Two sections carry most of the practical weight:
 
 - **反例 / What this lens is NOT** names the adjacent style each director gets confused with and states the mechanical difference. Kubrick and Fincher are both cold and controlled — one presses people into architecture with a wide lens and one-point perspective, the other isolates them as specimens with long-lens compression. That distinction is what makes an overlay produce a different film rather than a different adjective.
-- **风格参数 / Style parameters** is a YAML block the main skill reads directly: lens kit in mm, preferred and forbidden camera moves, motion budget, shot-size bias, composition patterns, key quality and ratio, palette, average shot length, transition bias, sound policy, performance register, aspect bias, AI clip duration and prompt bias, and the negative-prompt additions that style requires.
+- **风格参数 / Style parameters** is a YAML block the main skill reads directly: lens kit in mm, a `depth` block (depth of field, foreground element, layers, focus, and `basis`: which lines are the module's own and which are the house default of a foreground element with narrow depth of field), preferred and forbidden camera moves, motion budget, shot-size bias, composition patterns, key quality and ratio, palette, average shot length, transition bias, sound policy, performance register, aspect bias, AI clip duration and prompt bias, and the negative-prompt additions that style requires.
 
 Every module ends by directing the **same** control scene — a person stands at a closed apartment door holding something they intend to give away, hesitates, and leaves without knocking — so the files can be read side by side as answers to one question.
 

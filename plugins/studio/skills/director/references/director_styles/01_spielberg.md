@@ -90,6 +90,12 @@ camera:
   height: "成人对话眼平；奇观与威胁段落降到 1.0-1.3m 的孩子视线高度，机位锁定"
 shot_size_bias: ["medium close-up reaction", "wide with three-plane depth", "medium two-shot", "insert on the carried object", "extreme wide for scale"]
 composition: ["three-plane deep staging", "silhouette against a bright named source", "doorway frame-within-frame", "subject in lower third under a large event", "clear exit visible in every wide"]
+depth:
+  depth_of_field: "moderate to deep, about f/4-f/5.6 on 21-35mm, so all three planes read; shallow only on the 135mm reaction"
+  foreground: "a prop or a secondary figure in the near plane of every wide"
+  layers: "three: foreground prop or person / subject / background event or exit"
+  focus: "one rack focus across the planes per scene as a reveal"
+  basis: "from the module"
 lighting:
   key_quality: mixed
   key_ratio: "3:1 温暖段；8:1 威胁段"

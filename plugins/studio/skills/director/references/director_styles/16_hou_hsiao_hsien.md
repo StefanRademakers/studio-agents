@@ -96,6 +96,12 @@ camera:
   height: "seated eye height 1.0-1.2m, locked, unchanged for the whole scene"
 shot_size_bias: ["wide", "medium wide", "doorway-framed wide", "medium two-shot at distance", "empty room after exit"]
 composition: ["doorway or window frame eating the outer quarter of the frame", "three simultaneous planes of activity", "figures small and off-centre", "flat frontal wall behind the action", "camera positioned outside the room being filmed"]
+depth:
+  depth_of_field: "deep, 50mm at about f/8 focused near 10 m, so 5 m to infinity is sharp"
+  foreground: "a door or window frame taking about a quarter of the frame on each side, plus a table corner or a task in progress"
+  layers: "three planes, all with activity at the same time"
+  focus: "fixed for the whole take"
+  basis: "from the module"
 lighting:
   key_quality: soft
   key_ratio: "2:1 to 4:1"

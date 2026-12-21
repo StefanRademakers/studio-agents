@@ -92,6 +92,12 @@ camera:
   height: "眼平；入场长镜头维持 1.5-1.6m 恒定，暴力节拍可掉到腰高"
 shot_size_bias: ["steadicam medium tracking", "close-up on excitement or shame", "wide of the room as a social map", "insert of money/hands/glass", "frontal medium for direct address"]
 composition: ["subject centred with the world streaming past behind", "layered background of people who all have business", "practical light source burning in frame", "over-shoulder into a room the character is not yet allowed in", "frontal symmetrical only for direct address"]
+depth:
+  depth_of_field: "moderate to deep on 18-27mm so the room stays attached to the person; shallow on the 75mm landing of a fast push"
+  foreground: "shoulders and passing people crossing close to the lens, a practical lamp or glass at the frame edge"
+  layers: "three layers of background people, each mid-action"
+  focus: "follows the lead through the move; no rack focus as a device"
+  basis: "layers from the module; foreground and depth of field house default (the module is silent)"
 lighting:
   key_quality: hard
   key_ratio: "5:1，方向混乱（多个实用光源互相打架）"
