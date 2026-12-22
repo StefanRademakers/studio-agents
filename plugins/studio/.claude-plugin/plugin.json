@@ -1,7 +1,7 @@
 {
   "name": "studio",
-  "version": "0.20261221.2020",
-  "description": "MediaVibe Studio skills: direct a story to shots, prompts and the Framenux timeline; write prompts per generation model; make character, object and scene reference sheets; cinematic image prompts; build and review 3DNux games. Never submits paid generations on its own.",
+  "version": "0.20261222.700",
+  "description": "MediaVibe Studio skills: develop and write a story from idea to screenplay in Scriptnux; direct a story to shots, prompts and the Framenux timeline; write prompts per generation model; make character, object and scene reference sheets; cinematic image prompts; build and review 3DNux games. Never submits paid generations on its own.",
   "author": {
     "name": "MediaVibe"
   },

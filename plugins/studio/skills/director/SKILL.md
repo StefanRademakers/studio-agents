@@ -68,6 +68,7 @@ Load *parts* of files, not whole files. The four largest references — `failure
 | Put prompts into Studio: connect, fill the GenAI composer, attach references, check content | P | `references/studio-handoff.md` |
 | Land a scene on the Framenux timeline over MCP, or any Studio job of more than a few calls | P | `references/studio-scripting.md` — one script instead of many calls |
 | The story is in Scriptnux / the Script workspace; read the screenplay, write scenes or beats back | P | `references/scriptnux.md` |
+| Only an idea, or the story itself needs work (premise, characters, structure, treatment, pages, script notes) | — | `../story-writer/SKILL.md`: develop it there first, then come back with the pages |
 | Director lens + medium ("3D animation directed by Kubrick"), own style definition, supplied sheets/photos, a room layout or a series bible | P | `references/production-inputs.md` |
 | Assets, @tokens, character / location / object sheets, production bible | P (stage 4–5) | `references/token-and-asset-rules.md` |
 | Shot prompt list for storyboard frames | P (stage 6) | `references/shot-prompt-format.md` |

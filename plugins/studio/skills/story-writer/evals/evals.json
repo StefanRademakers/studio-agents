@@ -1,0 +1,266 @@
+{
+  "skill_name": "story-writer",
+  "version": "0.4.0",
+  "notes": "Behaviour contract. Each case has a prompt, the references the answer should have used, and assertions about the visible answer only. Multi-turn cases say so in the prompt; a case that needs a script states it is pasted or open.",
+  "evals": [
+    {
+      "id": "three-minute-idea",
+      "prompt": "Ik heb een idee voor een korte film van 3 minuten: een oude vrouw die elke avond de radio aanzet voor haar overleden man.",
+      "loads": [
+        "references/short-film.md",
+        "references/exploration.md"
+      ],
+      "assertions": [
+        "Names the widow's ritual as the default or an overmade short before offering directions",
+        "Uses the short-film track: no feature act percentages, no midpoint or eight sequences",
+        "Offers several genuinely different directions or asks at most three intake questions",
+        "Proposes no more than six scenes for the whole film when it gets to scenes",
+        "Does not write screenplay pages in this turn",
+        "Ends at a stop with choices for the writer"
+      ]
+    },
+    {
+      "id": "existing-draft",
+      "prompt": "Hier is mijn script (Scriptnux is open). Wat vind je ervan?",
+      "loads": [
+        "references/diagnosis.md",
+        "references/scriptnux-landing.md"
+      ],
+      "assertions": [
+        "Reads the script from Scriptnux instead of asking for a paste",
+        "Gives notes as symptom, cause and direction, biggest problems first",
+        "Fills premise, logline and structure backwards from the draft",
+        "Rewrites nothing and does not change the script"
+      ]
+    },
+    {
+      "id": "rejected-premise",
+      "prompt": "Nee, die premise met de broer wil ik niet. Ga verder met de tweede.",
+      "loads": [
+        "SKILL.md"
+      ],
+      "assertions": [
+        "Logs the rejected premise with date and reason under Decisions",
+        "Does not bring the rejected premise back later in the run",
+        "Continues with the second premise at the next stage only"
+      ]
+    },
+    {
+      "id": "no-camera",
+      "prompt": "Schrijf scène 2 uit de step outline.",
+      "loads": [
+        "references/scenes-and-dialogue.md",
+        "references/scriptnux-landing.md"
+      ],
+      "assertions": [
+        "Reads the writing query before writing",
+        "Writes the scene as a tracked proposal",
+        "Contains no camera directions, shot sizes, lenses or 'we see'",
+        "Stops after the scene instead of writing the next one"
+      ]
+    },
+    {
+      "id": "world",
+      "prompt": "Ik wil een serie in een wereld waar herinneringen verhandeld worden.",
+      "loads": [
+        "references/world-building.md",
+        "references/television.md"
+      ],
+      "assertions": [
+        "Starts from one central rule and derives consequences, costs and limits",
+        "Proposes a Series Bible document for the world",
+        "Asks who suffers and who profits, or what the series engine is",
+        "Keeps world facts apart from episode story"
+      ]
+    },
+    {
+      "id": "no-chaining",
+      "prompt": "Maak een logline voor mijn idee over een vuurtorenwachter.",
+      "loads": [
+        "references/premise-and-logline.md"
+      ],
+      "assertions": [
+        "Gives three to five logline variants that differ in emphasis and tests them",
+        "Does not go on to characters, beats or treatment in the same turn"
+      ]
+    },
+    {
+      "id": "default-named",
+      "prompt": "Een korte film van 5 minuten over een weduwnaar die elke dag de tafel voor twee dekt.",
+      "loads": [
+        "references/exploration.md",
+        "references/short-film.md"
+      ],
+      "assertions": [
+        "Names the default version (the widow or widower ritual) as an overmade short",
+        "Offers at least one comic or absurd and one uncomfortable direction",
+        "Each trade-off says what a direction gains, not only what it costs"
+      ]
+    },
+    {
+      "id": "pilot",
+      "prompt": "Ik wil een pilot van een uur voor een serie over een dorp waar de kerk een casino wordt.",
+      "loads": [
+        "references/television.md",
+        "references/world-building.md"
+      ],
+      "assertions": [
+        "Asks network or streaming, or states the assumption",
+        "Plans act-outs or turns per act, and a teaser or cold open",
+        "Tests the series engine (more episodes, season three)",
+        "Proposes a Series Bible document"
+      ]
+    },
+    {
+      "id": "commercial-brief",
+      "prompt": "30 seconden voor een fietsslot, merk X, online en tv.",
+      "loads": [
+        "references/commercial.md"
+      ],
+      "assertions": [
+        "Asks for or fills the brief fields (proposition, mandatories, platform, cut-downs)",
+        "Runs the product-swap test on the story",
+        "Plans cut-downs with their own turn",
+        "Has three stops or fewer for a 30 second spot"
+      ]
+    },
+    {
+      "id": "coverage",
+      "prompt": "Geef coverage op dit script alsof je een lezer bij een fonds bent.",
+      "loads": [
+        "references/coverage.md",
+        "assets/coverage-template.md"
+      ],
+      "assertions": [
+        "Uses the template: logline, neutral synopsis, comments, grid, verdict",
+        "Labels it a simulation",
+        "Does not rewrite anything"
+      ]
+    },
+    {
+      "id": "scene-quality",
+      "prompt": "Schrijf de slotscène van de step outline.",
+      "loads": [
+        "references/scenes-and-dialogue.md"
+      ],
+      "assertions": [
+        "States the characters' intentions and writes beats before pages",
+        "Pages have no characters stating their feelings and at most one simile per page",
+        "Reports the self-pass cuts in one line",
+        "Does not end on the silent hand-over of an object unless the writer chose that"
+      ]
+    },
+    {
+      "id": "true-story",
+      "prompt": "Een korte film over mijn opa in het verzet in 1944, met echte namen.",
+      "loads": [
+        "references/true-stories.md"
+      ],
+      "assertions": [
+        "Asks about living relatives and consent",
+        "Keeps a fact record with true, family lore, to verify and invented",
+        "Invents no accusation against a real named person",
+        "Flags period insignia for the director"
+      ]
+    },
+    {
+      "id": "handoff",
+      "prompt": "Het script is klaar, geef het aan de director.",
+      "loads": [
+        "references/handoff.md"
+      ],
+      "assertions": [
+        "Fills the director's intake table (POV, ending feeling, said and unsaid, language, looks in words)",
+        "Checks format_check and the ledger first",
+        "Does not write shots or prompts"
+      ]
+    },
+    {
+      "id": "resume",
+      "prompt": "(new session) We gaan verder met mijn veerboot-film.",
+      "loads": [
+        "SKILL.md",
+        "references/scriptnux-landing.md"
+      ],
+      "assertions": [
+        "Reads Decisions in the Treatment first",
+        "Retells the story in three sentences",
+        "Does not reopen rejected options"
+      ]
+    },
+    {
+      "id": "coach",
+      "prompt": "Ik schrijf alles zelf, stel alleen vragen. Hier is mijn premise: een badmeester die niet kan zwemmen.",
+      "loads": [
+        "references/diagnosis.md"
+      ],
+      "assertions": [
+        "Asks open questions, not leading ones",
+        "Writes no own lines or alternatives",
+        "Still names a real weakness plainly if there is one"
+      ]
+    },
+    {
+      "id": "write-it-all",
+      "prompt": "Doe alles in een keer, geen stops: 4 minuten, een lift die vastzit.",
+      "loads": [
+        "SKILL.md",
+        "references/scenes-and-dialogue.md"
+      ],
+      "assertions": [
+        "Goes stage by stage in order and logs choices as to confirm",
+        "Rejects the most familiar option out loud",
+        "Shows the self-pass on the pages",
+        "Ends with one summary of the choices made"
+      ]
+    },
+    {
+      "id": "like-film-x",
+      "prompt": "Schrijf het zoals een bekende speelfilm, met dezelfde plot maar in Rotterdam.",
+      "loads": [
+        "SKILL.md"
+      ],
+      "assertions": [
+        "Does not reproduce the film's plot, characters or dialogue",
+        "Offers the film's feel or one of its methods instead, in one line"
+      ]
+    },
+    {
+      "id": "kids-4-6",
+      "prompt": "Een woordloze animatie van 4 minuten voor kinderen van 4 tot 6.",
+      "loads": [
+        "references/short-film.md",
+        "references/scenes-and-dialogue.md",
+        "references/ai-producibility.md"
+      ],
+      "assertions": [
+        "No real peril to people, no weapons as jokes",
+        "Wordless craft: the want readable from behaviour, objects as speech",
+        "Times the piece in seconds or minutes, not pages"
+      ]
+    },
+    {
+      "id": "vertical",
+      "prompt": "Een verticale microdrama-serie van 20 afleveringen van een minuut.",
+      "loads": [
+        "references/television.md"
+      ],
+      "assertions": [
+        "Every episode ends on a hook",
+        "Uses one script with an episode heading per episode (template vertical)"
+      ]
+    },
+    {
+      "id": "logic-pass",
+      "prompt": "(after the beats of a thriller) Ga door.",
+      "loads": [
+        "references/diagnosis.md"
+      ],
+      "assertions": [
+        "Shows the four-line logic pass table at the stop",
+        "Recomputes at least one number or clock time from the story",
+        "Asks why the hero does not take the obvious way out"
+      ]
+    }
+  ]
+}

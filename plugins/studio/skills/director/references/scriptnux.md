@@ -51,7 +51,8 @@ app; do not work from memory and do not keep a second copy here. The short of it
   director and go to the shot list, never into the script.
 - Each scene changes something, starts late and ends early.
 
-The order is the writer's order: one or two sentences, a short account of the story, beats on the board
+Developing the story itself (idea to pages, notes on a draft) is `../../story-writer/SKILL.md`; its handoff is
+what you start from. The order is the writer's order: one or two sentences, a short account of the story, beats on the board
 (`beat.add`), scenes with title and summary (`scene.add`, `scene.title`, `scene.summary`), then pages. Ask where
 the writer is and start there. When the pages are in: `format_check` must report nothing, `characters` and
 `locations` must show each person and place once, and `script` gives the page count against the target.
@@ -81,10 +82,9 @@ The script is the writer's. Reading is free; a change needs their ask.
 
 ## Limits
 
-- Standalone Scriptnux can hold several scripts, each in a tab: `documents` lists them; `document.new`,
+- Scriptnux holds several scripts, each in a tab (in Studio per project): `documents` lists them; `document.new`,
   `document.activate` and `document.close` open, switch and close them; every other command goes to the active tab.
-  Standalone is reachable on the desktop only. Inside Studio there is one script per project (no tabs); it is
-  reachable in the browser too and loads on first use.
+  Standalone is reachable on the desktop only; inside Studio it is reachable in the browser too and loads on first use.
 - Ids of scenes and paragraphs live in `.scriptnux` files and in FDX files (Scriptnux and Final Draft 12+ write them).
   A Fountain file gets new ids each time it is opened, so matching a later rewrite works by number and text there.
 - Saving as FDX keeps everything: what Final Draft has no place for travels in a section of Scriptnux's own.
