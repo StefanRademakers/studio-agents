@@ -163,9 +163,10 @@ which list is recommended for that scene:
 Then, as needed:
 - The reading document: scenes, beats, shot plan, bible, sheet prompts.
 - `story.json` per `story-json.md` when the user wants it in Studio or asks for data.
-- Studio landing (when requested): each shot = Framenux marker + prompt block with its own
-  references; each scene = one direction block (STYLE / LIGHT / CAMERA + axis + scene-wide
-  references). "Send Shot to GenAI" sends one shot, "Send In/Out to GenAI" a clip. Block rules:
+- Studio landing (when requested): each shot = Framenux marker + prompt block with only the
+  references of that one shot; each scene = one direction block (STYLE / LIGHT / CAMERA + axis) with
+  every asset used in two or more shots and the whole cast in the room (`timeline-prompt-format.md`,
+  "Where references go"). "Send Shot to GenAI" sends one shot, "Send In/Out to GenAI" a clip. Block rules:
   `timeline-prompt-format.md`, "Landing in Studio". Never submit paid generation without the
   user's explicit request. Over MCP, land a scene with one script: `studio-scripting.md`.
 - Story already in Scriptnux (the Script workspace): read it from there instead of asking for a

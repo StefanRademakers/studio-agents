@@ -63,13 +63,16 @@ from mediavibe import app, return_value
 
 SCENE_START = 0.0          # seconds on the timeline where the scene begins
 DIRECTION = "STYLE: naturalistic 35mm. LIGHT: low warm practicals. CAMERA: handheld, eye level. Axis: A left, B right."
-SCENE_REFS = [{"providerId": "characters", "assetId": "loc-kitchen", "name": "Kitchen", "token": "@kitchen", "role": "location"}]
-SHOTS = [  # (seconds, shot line, references visible in this shot)
-    (3.0, "Wide. @anna enters and stops at the table. Ends looking at the letter.",
-     [{"providerId": "characters", "assetId": "char-anna", "name": "Anna", "token": "@anna", "role": "character"}]),
-    (2.5, "Close on the letter in her hands. Ends as she folds it.", []),
-    (4.0, "Medium two-shot. @ben comes in behind her. Ends on his face.",
-     [{"providerId": "characters", "assetId": "char-ben", "name": "Ben", "token": "@ben", "role": "character"}]),
+# Assets needed in two or more shots, and everyone in the room, go on the Direction Block
+# (timeline-prompt-format.md, "Where references go"). Only a one-shot asset goes on its Prompt Block.
+SCENE_REFS = [{"providerId": "characters", "assetId": "loc-kitchen", "name": "Kitchen", "token": "@kitchen", "role": "location"},
+              {"providerId": "characters", "assetId": "char-anna", "name": "Anna", "token": "@anna", "role": "character"},
+              {"providerId": "characters", "assetId": "char-ben", "name": "Ben", "token": "@ben", "role": "character"}]
+SHOTS = [  # (seconds, shot line, references needed by this shot alone)
+    (3.0, "Wide. @anna enters and stops at the table; @ben stays at the door behind her. Ends looking at the letter.", []),
+    (2.5, "Close on @letter in her hands. Ends as she folds it.",
+     [{"providerId": "characters", "assetId": "prop-letter", "name": "Letter", "token": "@letter", "role": "prop"}]),
+    (4.0, "Medium two-shot. @ben comes up behind her. Ends on his face.", []),
 ]
 
 state = await app.command("editor.state")
@@ -108,7 +111,9 @@ return_value({"blocks": [{"kind": b["kind"], "shots": b.get("shots"), "reference
 ```
 
 Read the result: every prompt block lists exactly its own shot, the direction block lists all shots
-of the scene, and every block carries the tokens you meant. `draft` is the text "Send In/Out to
+of the scene, and every block carries the tokens you meant: shared assets and the whole cast on the
+direction block, one-shot assets on their own prompt block. In `draft`, the first shot and the widest
+shot reference and name everyone who should be in the room. `draft` is the text "Send In/Out to
 GenAI" would deliver; compare it with the timeline prompt you wrote
 (`timeline-prompt-format.md`). Report markers, blocks, tokens and that nothing was generated.
 

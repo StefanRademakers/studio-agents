@@ -59,7 +59,7 @@ registry token the prompt names. `route` is `S` (stills) or `V` (timeline clip);
 |---|---|---|
 | shot boundaries (`startSec`, `durationSec`) | markers | `timeline.marker.create` |
 | `shots[].prompt` | prompt block spanning the shot (`metadataBlock.kind: 'prompt'`) | `blocks.create`, `kind: "prompt"` |
-| shot `tokens` + asset roles | references on that shot's prompt block, with `token` and `role` | `references` on that block |
+| shot `tokens` + asset roles | assets in two or more shots of a run, and the whole cast in the room: references on the run's direction block; an asset of one shot only: on that shot's prompt block (`timeline-prompt-format.md`, "Where references go") | `references` on that block |
 | `blocks` + `axis`, scene-wide references | direction block spanning the scene (`metadataBlock.kind: 'direction'`) | `blocks.create`, `kind: "direction"` |
 | character assets that exist in CharacterNux | character callouts (sheets travel as cast references) | by hand in the app |
 | `frameFile` | image clip on the top video track (animatic) | `import_media`, then `timeline.clip.insert` |

@@ -79,7 +79,8 @@ For speed, the steps of §3 and the read-back of §4 can run as one script
   items and the STYLE/LIGHT/CAMERA text as the shared prompt) when the workflow supports it, so all
   keyframes of a scene sit in one draft; otherwise one recipe per shot.
 - Alternative: land the shots in Framenux as markers with prompt blocks under one direction block
-  (`timeline-prompt-format.md`, "Landing in Studio") and let the user send ranges with "Send Shot to
+  (`timeline-prompt-format.md`, "Landing in Studio"; shared assets and the cast on the direction
+  block, see "Where references go") and let the user send ranges with "Send Shot to
   GenAI" / "Send In/Out to GenAI". A multishot prompt that is already in the composer lands the same
   way with Timeline > "Import GenAI Prompt to Timeline". Over MCP the whole landing is one script:
   `studio-scripting.md`.

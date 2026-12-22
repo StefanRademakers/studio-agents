@@ -96,12 +96,30 @@ Rules:
 
 - **Markers are the shots** and set their times; blocks carry no time codes of their own.
 - **Prompt Block**, one per shot, spanning that shot: only that shot's line (spec, staging, action,
-  end state) plus the references visible in it, with token and role.
+  end state) plus the references that belong to that shot alone (see "Where references go").
 - **Direction Block**, one per scene, spanning all its shots: the scene paragraph (STYLE, LIGHT,
-  CAMERA, axis) plus references that hold for the whole scene. Sent once, above the time blocks;
-  its references are bound but do not appear in the per-shot `References:` lines.
+  CAMERA, axis) plus the references shared by the shots (see below). Sent once, above the time
+  blocks; its references are bound but do not appear in the per-shot `References:` lines.
 - **Character callouts** only point out who is who on top of a filmed reference or animatic; their
   character sheets travel along. Not needed when the prompt blocks already bind the sheets.
+- **Where references go.** Decide it per run (each run is its own generation), for every kind of
+  sheet: people, location, props, wardrobe, style and state sheets (the same person wet, wounded,
+  without skin).
+  1. List for every asset the shots of the run that need it.
+  2. Needed in two or more shots: bind it on the Direction Block. Needed in exactly one shot (an
+     insert, one framing reference): bind it on that Prompt Block. Never in both places.
+  3. Everyone present in the room goes on the Direction Block, even a person who acts in only one
+     shot: wider shots show them. Binding people per Prompt Block leaves them out of the opening
+     shots (seen 2026-12-22: two of four doctors missing from shot 1).
+  4. Repeat the shared assets in the Direction Block of every run. Leave out an asset that would
+     contradict the run (no normal sheet of a person in the run where he is already changed).
+  5. An asset shared by only part of a run (a state sheet from shot 5 on): put a second Direction
+     Block on its own Direction track over just those shots. Framenux binds its references to those
+     shots only and heads its text `Shots 5–10 of 10:` (unit-tested, not yet seen live). Do not put a
+     state sheet on the run-wide Direction Block: the earlier shots would get it too.
+  6. Binding is not enough: every wider shot's line names who is visible and where they stand, and
+     the Direction text says what each state sheet is, from which shot it applies, and that it is the
+     same person, not an extra one.
 - Do not create Location, Scene Info or References blocks: they are legacy (Clip > Legacy). Old
   timelines that use them still work.
 - **Which shot a block belongs to** (prompt, direction and character alike): the block's centre lies
@@ -125,3 +143,5 @@ Rules:
 - Blocks contiguous and totalling the clip; every block has visible people, positions and gaze.
 - Every token exists in the bible and has an approved sheet; none is invented. In Studio, use the composer's actual bound tokens (e.g. `@image5`), or have the reference renamed to the bible token, before handoff: an unbound token is only text.
 - The turn sits whole inside one clip, or its key shot goes route S.
+- References placed by "Where references go": `prompt.read` on the first shot, on one wide shot and on
+  each run lists every person who should be in the room, in the references and in the text.
