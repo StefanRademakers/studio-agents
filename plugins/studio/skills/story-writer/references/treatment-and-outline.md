@@ -24,15 +24,19 @@ One row per scene, before any page is written:
 |---|---|
 | Heading | INT./EXT. place - time |
 | One sentence | what happens |
-| Value | in and out (hope to doubt) |
+| Value | in and out (hope to doubt); for a scene that gives rather than turns, `held: <value>` |
 | Beat | which beat of the board it serves |
 | Purpose | what this scene does that no other does |
+| Gives | what the scene gives and its direction against the previous row (`rhythm-and-breath.md`); for a confrontation also its rung (`characters.md`) |
+| Audience question | what the viewer should be asking at the end of the scene |
 
-Then run the **delete test** on each scene: remove it; if nothing in the story breaks, cut it or merge it.
-Check: every scene turns a value; no scene is pure exposition; no two neighbouring scenes do the same job;
-the scene count fits the runtime (`short-film.md` for shorts).
+Then run the **delete test** on each scene: remove it and ask what the audience would miss. A change, but also a
+feeling given time to land, company, a laugh, rest before a push, or knowledge they wanted. If they would miss
+nothing, cut it or merge it. Check: every scene turns a value or gives one of those named things; no scene is pure
+exposition; read the `Gives` column for rhythm (`rhythm-and-breath.md`, The rhythm check); no two neighbouring
+scenes do the same job; the scene count fits the runtime (`short-film.md` for shorts).
 
-For a short, a row is a **turn**, not necessarily a new heading: continuous action in one place stays one scene with
+For a short, a row is a **turn or a breath**, not necessarily a new heading: continuous action in one place stays one scene with
 several rows. Where the outline simply follows from agreed beats, say so at the stop instead of inventing
 alternatives; offer only the one or two places where it could go another way.
 
@@ -52,6 +56,22 @@ payoffs too.
 Per sequence (features, thrillers, mysteries, anything with a twist): who knows what, the audience, the protagonist
 and the opponent. Decide for each secret whether the audience knows it before the character (suspense) or with the
 character (surprise). A twist is fair only if the clues were on screen.
+
+| Secret | Audience | Protagonist | Opponent | From scene |
+|---|---|---|---|---|
+| The partner is alive | knows (suspense) | does not | knows | 18 |
+
+Use it also to set the distance of a threat: telling the audience early that the victim is safe keeps a comic
+mystery comic.
+
+**Clue matrix** (mysteries, twists): a second table under `Ledger`, one row per clue.
+
+| Clue | Planted (scene) | Reading A (innocent) | Reading B (true) | Who saw it | Revealed (scene) |
+|---|---|---|---|---|---|
+
+Every clue the reveal uses has a row; a clue with no Reading A glows and is spotted too early. Mark the first scene
+where the audience could name the answer from the matrix: if that is more than one sequence before the protagonist
+does, hide a clue or give a second suspect the same readings, so the lead is not left looking slow.
 
 ## Producibility
 

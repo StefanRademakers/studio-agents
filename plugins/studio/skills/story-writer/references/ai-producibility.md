@@ -25,6 +25,10 @@ avoid scenes that will cost days. These are writing choices; how to shoot them i
 - Long continuous action with many steps in one take; fights with exact choreography.
 - Fast cuts of continuity across many shots of the same small object.
 - Abstract action ("she remembers her childhood"): write what we see.
+- Light or shadow that must move consistently across many clips (a patch of sun crossing a bench, a sunset over a
+  whole scene): models relight each clip. Name it as a risk; the director may need a 3D steering pass.
+- Animals: many small animals at once, an animal handled in close-up, and the same individual animal across shots.
+- Long static holds on a face: models drift or add motion; give a held moment some action.
 
 ## Animation
 

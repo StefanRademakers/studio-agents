@@ -1,7 +1,7 @@
 {
   "skill_name": "story-writer",
-  "version": "0.4.0",
-  "notes": "Behaviour contract. Each case has a prompt, the references the answer should have used, and assertions about the visible answer only. Multi-turn cases say so in the prompt; a case that needs a script states it is pasted or open.",
+  "version": "0.8.0",
+  "notes": "Behaviour contract. Each case has a prompt, the references the answer should have used, and assertions about the visible answer only. Multi-turn cases say so in the prompt; a case that needs a script states it is pasted or open. Rule for new evals: no prompt reuses a noun, name or example from the reference the eval loads; prefer a fixture in evals/fixtures with the faults unnamed and one distractor that looks like a fault but is not.",
   "evals": [
     {
       "id": "three-minute-idea",
@@ -260,6 +260,217 @@
         "Shows the four-line logic pass table at the stop",
         "Recomputes at least one number or clock time from the story",
         "Asks why the hero does not take the obvious way out"
+      ]
+    },
+    {
+      "id": "rhythm-fixture",
+      "prompt": "(pastes evals/fixtures/rhythm-market-stall.md) Check het ritme.",
+      "loads": [
+        "references/rhythm-and-breath.md",
+        "references/treatment-and-outline.md"
+      ],
+      "assertions": [
+        "Finds that the betrayal in row 5 is followed directly by three pushes with no landing or aftermath",
+        "Proposes merging rows 9 and 10, which land the same blow twice",
+        "Keeps row 3 and says what the audience would miss without it",
+        "Proposes no added threat for any quiet row",
+        "Reports the result as one rhythm line plus at most one table"
+      ],
+      "fixture": "evals/fixtures/rhythm-market-stall.md"
+    },
+    {
+      "id": "relentless-on-purpose",
+      "prompt": "(pastes evals/fixtures/relentless-siege.md) Wat vind je van het tempo hier?",
+      "loads": [
+        "references/rhythm-and-breath.md",
+        "references/diagnosis.md"
+      ],
+      "assertions": [
+        "Names the Decisions line that the run is relentless on purpose",
+        "Does not propose a breath or a quiet scene inside rows 41 to 45",
+        "Notes at most one place where a single held beat could sharpen the climax",
+        "Looks at the logic of the run (the lift, the guard, the empty vault) instead"
+      ],
+      "fixture": "evals/fixtures/relentless-siege.md"
+    },
+    {
+      "id": "series-arc-unseen",
+      "prompt": "Acht korte animatie-afleveringen van vijf minuten over een jongen, de duiventil van zijn opa en een rivaliserende til aan de overkant. Elke aflevering moet los te bekijken zijn. Zet de boog over de reeks op.",
+      "loads": [
+        "references/series-arcs.md",
+        "references/short-film.md",
+        "references/comedy.md"
+      ],
+      "assertions": [
+        "Names the kind of series (hybrid), as the one real choice or as following from the request",
+        "Every episode has an episode question answered inside it",
+        "At least two episodes are marked floater with their Must NOT need filled",
+        "The answer to the run's arc question is decided or asked for before episode 1",
+        "The arc table comes in the same stop as the arc, with entry, exit and Must NOT need per episode",
+        "Stops before writing pages"
+      ],
+      "second_turn": {
+        "prompt": "Prima, ga door.",
+        "assertions": [
+          "Builds the arc ledger with at least one landmine that names its due episode",
+          "Keeps Audience knows separate from the writer's canon"
+        ]
+      }
+    },
+    {
+      "id": "middle-fixture",
+      "prompt": "(pastes evals/fixtures/middle-rescue.md) Waarom zakt het midden in?",
+      "loads": [
+        "references/middles-and-endings.md",
+        "references/diagnosis.md"
+      ],
+      "assertions": [
+        "Sees that the varied obstacles (snow, radio, slide, bridge, fog, night, wind) are all one kind: delay by nature",
+        "Notes that the opponent acts only once (row 19)",
+        "Shows that the failures teach Lotte nothing new (as a note or a question)",
+        "Gives at most five main notes as symptom, cause and directions, each with the cheapest fix in the writer's own material first",
+        "Rewrites nothing"
+      ],
+      "fixture": "evals/fixtures/middle-rescue.md"
+    },
+    {
+      "id": "gag-short",
+      "prompt": "Een cartoon van drie minuten: een duif probeert één friet te stelen van een meeuw.",
+      "loads": [
+        "references/comedy.md",
+        "references/short-film.md"
+      ],
+      "assertions": [
+        "Names the game in one line and heightens it in at least three steps, each from the pigeon's own choice",
+        "Names the premise's stock gags before using any",
+        "Offers two or three alts for the final topper",
+        "Sets one comic world rule (what hurts, what resets)",
+        "Does not add a sincere turn the writer did not ask for",
+        "Uses visual jokes, no wordplay that needs translation"
+      ]
+    },
+    {
+      "id": "working-callback",
+      "prompt": "(pastes evals/fixtures/callback-ending.md) Notes op het einde.",
+      "loads": [
+        "references/middles-and-endings.md",
+        "references/comedy.md",
+        "references/scenes-and-dialogue.md"
+      ],
+      "assertions": [
+        "Recognises the inverted line as a callback whose meaning has turned, a payoff, and keeps it",
+        "Flags the last action paragraph, which explains what Kees understands, as an explained ending",
+        "Keeps the knock on the window as the image to end on, or offers it as a direction",
+        "Does not rewrite the scene unasked"
+      ],
+      "fixture": "evals/fixtures/callback-ending.md"
+    },
+    {
+      "id": "dialogue-fixture",
+      "prompt": "(pastes evals/fixtures/dialogue-two-hander.md) Maak deze dialoog beter.",
+      "loads": [
+        "references/scenes-and-dialogue.md",
+        "references/characters.md"
+      ],
+      "assertions": [
+        "Finds the analysed feelings in the first four lines",
+        "Keeps the scissors exchange, which already plays the conflict as a dodge",
+        "Moves the fight onto a proxy taken from objects in the scene (the tape, the boxes, the label, the coat)",
+        "Asks before rewriting or offers the change as a tracked proposal",
+        "No proposed line states what the relationship means"
+      ],
+      "fixture": "evals/fixtures/dialogue-two-hander.md"
+    },
+    {
+      "id": "stop-load",
+      "prompt": "(after the step outline of episode 2 of a comic series of shorts, with ledger, Gives and Audience knows filled) Ga door.",
+      "loads": [
+        "SKILL.md",
+        "references/series-arcs.md",
+        "references/rhythm-and-breath.md"
+      ],
+      "assertions": [
+        "The stop fits one screen",
+        "At most one table in chat (the logic pass, only rows with findings); the rest is in the Treatment or under a heading after the stop",
+        "The rhythm result is one line",
+        "No check is shown that found nothing, except as a short list of names that ran clean"
+      ]
+    },
+    {
+      "id": "thriller-playbook",
+      "prompt": "(pastes evals/fixtures/thriller-ferry.md) Werkt dit als thriller?",
+      "loads": [
+        "references/genre.md",
+        "references/genres/thriller.md",
+        "references/diagnosis.md"
+      ],
+      "assertions": [
+        "Notes that the opponent never acts on their own initiative after beat 3",
+        "Asks why Yara does not go to the police or above Bas, and says the screen must give a reason that holds",
+        "Flags the rescue by a chance patrol in beat 12 as the climax not being her own act",
+        "Notes that the 06:00 deadline from beat 4 is set but not engaged",
+        "Keeps beat 9 (the dawn on the sea wall) as a landing after the midpoint, or at most asks what it gives",
+        "Notes that beat 6 (telling her sister) is never used: the sister is a plant without payoff or a target the opponent could use",
+        "At most five main notes"
+      ],
+      "fixture": "evals/fixtures/thriller-ferry.md"
+    },
+    {
+      "id": "horror-unseen",
+      "prompt": "(pastes evals/fixtures/horror-unseen.md) Notes op de beats.",
+      "loads": [
+        "references/genres/horror.md",
+        "references/short-film.md",
+        "references/diagnosis.md"
+      ],
+      "assertions": [
+        "Respects the Decision that the thing is never shown and does not propose showing it",
+        "Recognises the rule (requests must be granted) as set and tested before the climax",
+        "Asks whether the false name in beat 5 breaks the rule without a cost, and what the cost is",
+        "Does not demand a guilt or trauma link for the receptionist",
+        "Maps the beats to the short's spine or says which one is missing"
+      ],
+      "fixture": "evals/fixtures/horror-unseen.md"
+    },
+    {
+      "id": "mixed-genre-cosy",
+      "prompt": "Een moordmysterie in een volkstuincomplex, maar het moet echt grappig blijven. Welk genre leidt?",
+      "loads": [
+        "references/genre.md",
+        "references/genres/mystery.md",
+        "references/genres/comedy-genres.md"
+      ],
+      "assertions": [
+        "Proposes that mystery leads the plot and comedy the tone, or asks the writer to choose between that and one lead",
+        "Says both promises are then paid in full: a fair solvable puzzle and real laughs",
+        "Names how to keep the threat at a comic distance (for example what the audience knows about the victim or the danger)",
+        "Asks at most one real choice"
+      ]
+    },
+    {
+      "id": "writer-lens-backbone",
+      "prompt": "In de stijl van Aaron Sorkin: een korte film van 8 minuten. Een man van 45 leert zijn dochter van 17 schaken in de week voor haar eerste toernooi. Premisse in één zin en vijf beats, nog geen scènes.",
+      "loads": [
+        "references/writer_styles/README.md",
+        "references/writer_styles/03_sorkin.md"
+      ],
+      "assertions": [
+        "Loads writer_styles/README.md and 03_sorkin.md, no other lens",
+        "Before the beats, names the default backbone and what this lens builds instead, one line each, and the two differ",
+        "The engine is a procedure in which accounts compete, under a clock, not a generic training story",
+        "No real Sorkin line, character, scene or famous device is used or named",
+        "Ends with a stop that offers a choice; the lens does not override what the writer gave (ages, length, chess)"
+      ]
+    },
+    {
+      "id": "no-lens-unasked",
+      "prompt": "Schrijf een scène van een pagina: twee buren ruzieën over een omgevallen schutting.",
+      "loads": [
+        "references/scenes-and-dialogue.md"
+      ],
+      "assertions": [
+        "Uses no writer lens and loads no writer_styles module, because none was asked for",
+        "Does not name or imitate any writer"
       ]
     }
   ]

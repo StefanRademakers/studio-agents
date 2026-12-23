@@ -40,9 +40,20 @@ All text in this skill is written fresh. These sources shaped the topics and the
 - World building: Brandon Sanderson's laws of magic (lecture notes), used as three tests.
 - WGA Screenwriters' Handbook: the vocabulary of treatment, drafts, rewrites and polishes (terms only, no legal
   advice).
-- Critics and test stories, rounds 1 to 3 (2026-12-22, `MediaVibeAgents/docs/trials/story-writer/`) shaped
-  versions 0.2.0 to 0.3.x.
+- Critics and test stories, rounds 1 to 5 (2026-12-22 and 23, `MediaVibeAgents/docs/trials/story-writer/`) shaped
+  versions 0.2.0 to 0.7.0. Genre playbooks drew on the method notes in `D:\mediavibe\_references\screenwriting\notes`.
 - Our own `studio:director` (beat definition, Scriptnux reference) and the Scriptnux `guide` and `writing` queries.
+- Source study 2026-12-23 (notes and licences in `D:\mediavibe\_references\screenwriting\notes`, outside the
+  repo; method only, all text written fresh): jtydhr88/screenwriting-skills (MIT) for arcs across episodes
+  (landmines, debts, movements, character by episode grid), scene engineering and middle-act questions;
+  haowjy/creative-writing-skills (Apache-2.0) for pacing styles and quiet scenes, behavioural tests, the blind reader,
+  fact states and story-level model tells; danjdewhurst/story-skills (MIT) for scene outcomes, comedy and serial
+  packs and eval design; wgwtest/novel-writing and Huo0077/novel-writing-skills (MIT) for dialogue as behaviour and
+  foreshadowing tests; jwynia/agent-skills (no licence, study only) for ending failure states and the
+  shared-assumption move. Scene and sequel (Dwight Swain), suspense against surprise (Hitchcock's bomb under the
+  table), yes-but and no-and outcomes, setup, punch and topper, and the rule of three are common craft vocabulary.
+- John August and Craig Mazin, Scriptnotes (episode topics on set pieces, supporting characters, one-room films);
+  StudioBinder on villain arcs (belief, wound, escalation, point of no return).
 
 ## The plan
 

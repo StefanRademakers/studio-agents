@@ -35,7 +35,12 @@ Add `(client)` when the decision is the client's, not the writer's. A note the w
 - A default the writer chooses to keep can still get a second job: offer one way it can do more than the familiar
   version, once.
 - Constraints (runtime, no dialogue, client no-gos, the world rule) are one line at the top of `Decisions`; the
-  self-pass checks every scene against it.
+  self-pass checks every scene against it. Probe a constraint once for its edges when it is set ("no flashbacks":
+  photos? a voice on a recording?) and record the answer in the same line.
+- A note the writer heard and overruled (`stands`, note heard) is not raised again by later checks; a check that
+  would raise it reports it only if the story has since changed in a way that makes it a new problem.
+- Going back at the bible stage of a series touches bible rows (loglines, arc rows, the grid, the pattern), not
+  scenes: list those.
 - When two of the writer's own wishes conflict ("no message" and an ending that states one), name the conflict and ask
   which wins.
 - When the writer is torn between candidates (protagonists, endings), put them side by side on one test (the engine
@@ -47,11 +52,16 @@ Add `(client)` when the decision is the client's, not the writer's. A note the w
 | Heading | Holds |
 |---|---|
 | Logline, Premise, Characters, Beginning, Middle, End | the template's own headings |
+| World rules | when the story has a world or threat rule of its own: each rule with its limit and cost (`world-building.md`) |
 | Facts and checks | any story: every fact, procedure, claim or legal line marked `true`, `family lore`, `to verify` (with who checks it) or `invented` (`true-stories.md`) |
-| Ledger | plants and payoffs, the knowledge table, and for any plan, crime or countdown the plan and timeline table: minute, who is where, what each carries (`treatment-and-outline.md`) |
+| Ledger | plants and payoffs, the knowledge table, the clue matrix (mysteries, twists), and for any plan, crime or countdown the plan and timeline table: minute, who is where, what each carries (`treatment-and-outline.md`) |
 | Decisions | the lines above, newest last; unchosen loglines as `not chosen` lines |
 | For the director | the handoff table (`handoff.md`) |
 
-A Series Bible uses the same last four headings after its own.
+A Series Bible uses the same last four headings after its own, with one change: `Ledger` holds the `Arc ledger` and
+`Audience knows` tables (`series-arcs.md`), which take the place of the per-script ledger and knowledge table for
+anything that crosses episodes. Each episode's Treatment starts with an `Arc row` heading (its row of the arc table)
+and keeps its own `Ledger` only for plants paid inside the episode. Anything planted for a later episode goes to the
+Arc ledger.
 
 A new session starts by reading `Decisions` and retelling the story in three sentences.

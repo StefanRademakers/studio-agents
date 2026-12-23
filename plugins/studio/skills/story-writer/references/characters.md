@@ -38,11 +38,45 @@ are right. The best opponent attacks exactly the protagonist's misbelief.
 In a short the opponent is often not a person: a habit, a rule, a room, a clock, an absence. The test is only that
 something pushes back and the pressure rises.
 
+**Opponent failures:** evil without a reason of their own; weaker than the hero from the start; appears only when
+the plot needs a push; defeated by luck or by someone else; a plan that only works because others are stupid. Write
+the opponent's story as if the hero did not exist: what do they want, and what would they do next if nobody stopped
+them? Let them be partly right, and give them something to lose.
+
+**The bond.** Hero and opponent need something that keeps them from simply walking away: family, a job, a shared
+place, a shared goal. Without it the conflict can be solved by leaving.
+
+## Behaviour tests
+
+Run these on the main characters before pages, and on any scene where a character seems to act for the plot:
+- **What they protect, what they avoid saying out loud, what they can still justify to themselves.** Behaviour
+  follows from these three more than from a backstory.
+- **Stated motive is not the mechanism.** What people say about why they act is often not why. Write the act; let
+  the stated reason be a little off.
+- **People see others as character, themselves as circumstance.** She is "lazy"; he was "tired".
+- **Change costs something nameable:** status, a story about themselves, a relationship. If the change is free, it
+  is not a change.
+- **Watch the speed of agreement.** A yes that comes too fast is often not a yes; the no comes later, sideways, or
+  with their feet.
+- **No type labels.** "The narcissist", a personality type or a diagnosis as a description makes a type, not a
+  person.
+- **Audition the voice.** Before a key scene, a time jump or a confrontation without precedent, let the character
+  speak in chat with only what they know at that moment, without knowing where the story goes. Keep what surprises.
+- **The forced beat.** If every draft makes a character act stupid to reach the next beat, fix the beat, the
+  premise or the off-screen logistics, not the dialogue.
+
+## The ladder of conflict
+
+Conflict between two people rises in steps: irritation, open disagreement, a demand, a threat, an act that cannot be
+undone. A story that jumps from the first step to the last feels false; one that stays on one step drags. Mark on the
+step outline which rung each confrontation is on.
+
 ## Cast orchestration
 
 No two characters do the same job or speak in the same way. Each supporting character represents a different
 answer to the story's question (the controlling idea), or tests the protagonist in a different way. Merge two
-characters that do one job. In a short, one to three characters; any other person is a function (the waiter,
+characters that do one job. **Tier test:** remove a supporting character; if no main choice changes, merge or cut
+them. In a short, one to three characters; any other person is a function (the waiter,
 the voice on the phone).
 
 ## Character sheet (written for each main character)
@@ -55,6 +89,7 @@ Misbelief: ... (origin: only if the film shows it)
 Contradiction: ...
 How they talk: rhythm, vocabulary, what they never say
 What they would never do (and the scene where they do it)
+Comic signature (comedy, animation): how they move, fall, react
 ```
 
 Keep it short; the scenes reveal the rest. Physical description is a few words that make a person visible at

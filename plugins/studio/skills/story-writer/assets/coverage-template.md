@@ -21,6 +21,7 @@
 |---|---|---|---|---|---|
 | Premise and concept | | | | | |
 | Story and structure | | | | | |
+| Pacing and ending | | | | | |
 | Characters | | | | | |
 | Dialogue | | | | | |
 | Setting and world | | | | | |

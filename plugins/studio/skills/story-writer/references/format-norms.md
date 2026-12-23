@@ -24,7 +24,8 @@ rushed; one long scene after another reads as slow.
 
 - White space: action in paragraphs of at most four lines; a new paragraph for a new image. The page reads top to
   bottom as the film plays.
-- Scene heading: `INT.` or `EXT.` (`INT./EXT.` for a car or a doorway), place, ` - `, time of day, in capitals. A move to
+- Scene heading: `INT.` or `EXT.` (`INT./EXT.` for a car or a doorway; keep these in a Dutch or other-language script
+  too, since Scriptnux's format check reads them), place, ` - `, time of day, in capitals. A move to
   another room is a full heading (`INT. FARMHOUSE - KITCHEN - NIGHT`); short "secondary" headings with only a room name
   are a style some scripts use, but Scriptnux's format check wants all three parts. `CONTINUOUS` and `LATER` only when
   needed for clarity.

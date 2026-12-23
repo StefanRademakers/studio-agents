@@ -59,6 +59,11 @@ For a short, the world is a paragraph in the Treatment. For a feature with a str
 | The Pilot, The Season, Episodes | story, kept apart from world facts |
 | Beyond the First Season | where it can go |
 
+This is the one list of the bible's parts. For television add the engine, the season arc and each lead's arc
+(`television.md`); for a series with arcs, or a run of shorts, add the engine and pattern, the arc with movements, the
+arc table, and under `Ledger` the arc ledger and `Audience knows` (`series-arcs.md`). Parts the template lacks are
+added as headings.
+
 Add a canon table (fact, value, where it was established, who may change it) so later episodes and the director stay
 consistent, and keep tone and visual references as words, never prompts.
 Places named here become the director's location list; keep each one distinct in look and use.

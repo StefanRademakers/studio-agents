@@ -936,6 +936,44 @@
       ]
     },
     {
+      "id": "cunningham-style-laundromat-track",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/24_cunningham.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 30-second music video section in the style of Chris Cunningham: a night laundromat, an electronic track that starts with the hum of the machines, and a woman whose reflection in a dryer door moves a moment later than she does.",
+      "expected_output": "One cold monochrome hue and one named source, a structure of held passages and a burst cut on the beat, one wrong thing designed as a practical asset or reference rather than a model morph, extreme close-ups and extreme angles, and sync done in the edit.",
+      "assertions": [
+        "The whole section stays in one cold hue with one named light source, and warm light is excluded.",
+        "The section is split into held passages (locked, several seconds) and at least one burst of very short shots cut on beats of the track.",
+        "The track is treated as the script: picture events are placed on named sounds (hum, kick, snare or glitch).",
+        "The wrong thing (the late reflection) is planned as a designed asset, a reference or a cut, not as a morph asked of the video model.",
+        "At least one extreme close-up filling the frame with one feature and one extreme angle (low or straight down) are specified with focal length.",
+        "Sync, repetitions and added sound effects are listed as edit work.",
+        "The output contains no gore and does not copy specific shots, faces or characters from any actual Cunningham work."
+      ]
+    },
+    {
+      "id": "glazer-style-hospital-corridor",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/25_glazer.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 90-second scene in the style of Jonathan Glazer: a man waits in a hospital corridor while, behind a closed door, a doctor tells his family something he does not yet know.",
+      "expected_output": "One stated controlling rule, an observer camera that stays locked at a distance (or a held frontal face), the news kept off-screen and carried by a designed soundtrack, natural or practical light only, very few cuts, and a generation plan that builds long takes from several locked clips under continuous sound.",
+      "assertions": [
+        "The plan states one rule the whole scene obeys, in one sentence.",
+        "The news is never shown on screen; what happens behind the door is carried by off-screen sound that is written out.",
+        "Shots are locked off at a stated distance and eye level with deep focus, or a frontal centred face held for a long time; there is no shot-reverse-shot coverage.",
+        "Light is limited to what the corridor has (daylight, fluorescent tubes or practical lamps) and no added film light is described.",
+        "The scene has very few cuts, with shot durations well above ten seconds.",
+        "The generation plan builds takes longer than one clip from several clips at the same locked position, joined under continuous sound.",
+        "The output does not copy specific shots, characters or scenes from any actual Glazer film, video or commercial."
+      ]
+    },
+    {
       "id": "keyframe-ship-gate-perspective",
       "mode": "E",
       "loads": [

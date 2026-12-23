@@ -33,6 +33,8 @@ These are **reference modules**, not standalone skills. The host agent never loa
 | [21_guy_ritchie.md](21_guy_ritchie.md) | Guy Ritchie | Ensemble crime caper told by a wry narrator, wide lens in the face, name-card introductions, music-led cutting |
 | [22_jeunet.md](22_jeunet.md) | Jean-Pierre Jeunet | Storybook world with an all-knowing narrator, very wide lens on centred faces, green-red-gold palette, likes-and-dislikes introductions, chain reactions |
 | [23_demme.md](23_demme.md) | Jonathan Demme | Close-ups with the eyes straight into the lens, earned step by step; every bystander a person; music played inside the scene |
+| [24_cunningham.md](24_cunningham.md) | Chris Cunningham | Picture cut to the track; one wrong body, face or machine made practically in a cold ordinary place; held stillness, then bursts on the beat |
+| [25_glazer.md](25_glazer.md) | Jonathan Glazer | One controlling idea per piece; a fixed observer camera or a frontal face held for minutes; natural light; the event off-screen and carried by sound |
 
 ## Module structure
 

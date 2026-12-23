@@ -17,7 +17,7 @@ leave." Write three things beside it:
 
 Tests:
 - Does the trait of the character cause the outcome? If any person could be in this story, it is a situation,
-  not a premise.
+  not a premise. In horror, a threat that presses on what the lead loves or owns already ties them in (`genres/horror.md`).
 - Is there a reason it happens now?
 - The core-image test holds (`exploration.md`).
 

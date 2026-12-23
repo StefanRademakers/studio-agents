@@ -30,8 +30,7 @@ their questions. Pick by what the story is:
 
 The last act is usually the shortest; a long last act needs escalation of its own. Named structures (Hero's
 Journey, Story Circle, Fifteen Beats) describe stories, they do not make them: readers mark down scripts that feel
-built from a formula. A sagging middle usually means the goal does not change or the opponent does not
-grow.
+built from a formula. A sagging middle: `middles-and-endings.md`, The engine of the middle.
 
 ## A beat
 
@@ -42,7 +41,9 @@ beats: `../director/assets/beat-sheet-template.md`.)
 
 ## Genre and television
 
-Every genre has a promise and obligatory scenes: `genre.md`. Pilots, episodes and series: `television.md`.
+Every genre has a promise and obligatory scenes: `genre.md`. Pilots, episodes and series: `television.md`; arcs
+across episodes and series of shorts: `series-arcs.md`. The middle, the crisis, endings, openings and payoffs:
+`middles-and-endings.md`. Rhythm across scenes: `rhythm-and-breath.md`.
 
 ## Lands in
 

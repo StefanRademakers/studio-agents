@@ -36,7 +36,8 @@ restate the stakes, and the melodrama is high and fast. Write it as one script w
 
 ## Engine tests
 
-- Name ten more episodes in one line each. If they are hard to find, the engine is weak.
+- Name ten episodes in one line each (`series-arcs.md`, Engine and pattern). If they are hard to find, the engine is
+  weak.
 - Where are the characters in season three? If the answer is "the same", the series has a sitcom engine; if
   "changed", it needs a season arc.
 - Can the engine survive the loss of its premise (the couple get together, the case is solved)?
@@ -48,6 +49,11 @@ engine.
 
 On the board: the act-outs first, then A, B and C beats per act in their own color, then scenes. In a writers' room
 the documents are the pitch (a paragraph), the beat sheet, the outline (scene by scene), then the script.
+
+## Arcs across episodes
+
+Episode and season questions, tracks and movements, the arc ledger with landmines and debts, the audience-knows
+table, the character grid and the checks per episode: `series-arcs.md`.
 
 ## The series bible
 

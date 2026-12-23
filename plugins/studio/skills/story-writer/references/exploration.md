@@ -28,6 +28,14 @@ asks for it. Of the directions:
 - at least one changes who the story is about (age, class, the other side);
 - each trade-off says what it **gains** as well as what it costs. Darker or stranger is not a cost by itself.
 
+**The shared-assumption test** (also in Develop at the premise, when the writer came with a chosen idea). Name three to five predictable versions, then the hidden assumption they share (the
+old man is lonely; the box holds a secret; the ending is a reconciliation). Ban that assumption for at least half the
+directions. Other moves: subtract the obvious element, invert who has the power, flip the point of view, or ask "if
+this is true, what else must be true?" instead of making it bigger.
+
+**Choose in two rounds.** First shortlist on pull and originality, with feasibility set aside; then test the
+shortlist for runtime, budget and producibility. Asking for original and feasible at once gives average picks.
+
 ## Lenses for directions
 
 Generate five to eight directions by turning the seed through different lenses. Each direction is three lines:

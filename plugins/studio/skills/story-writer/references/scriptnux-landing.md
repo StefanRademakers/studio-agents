@@ -11,8 +11,8 @@ way a writer keeps a treatment beside the script:
 
 | Document | Template id | Holds |
 |---|---|---|
-| Treatment | `treatment` | the template's headings, then Facts, Ledger, Decisions, For the director (order in `decisions.md`) |
-| Series Bible | `series-bible` | Logline, World and Tone, Characters, The Pilot, The Season, Episodes, Beyond the First Season |
+| Treatment | `treatment` | the template's headings, then Facts and checks, Ledger, Decisions, For the director (order in `decisions.md`) |
+| Series Bible | `series-bible` | Logline, World and Tone, Characters, The Pilot, The Season, Episodes, Beyond the First Season; arc parts added as headings (`world-building.md`, The bible) |
 | Step Outline | `step-outline` | only when the writer wants the outline apart from the script |
 | Text Document | `text` | an AV script for a commercial (video and audio as alternating `VIDEO:` and `AUDIO:` paragraphs, since the template has no table), pitch documents, research notes |
 | Vertical Drama | `vertical` | a micro-drama series, episode headings in one script |
@@ -67,4 +67,5 @@ One `batch` per stage; tracking as in Safety below.
 
 ## Form without Scriptnux
 
-`format-norms.md`. Show proposed changes in chat as `[+ added text]` and `[- cut text]`.
+`format-norms.md`. Show proposed changes in chat as `[+ added text]` and `[- cut text]`; whole new scenes go as plain Fountain, marked
+`new` above the heading.

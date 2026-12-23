@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- Director style `25_glazer.md` (Stefan): Jonathan Glazer (one controlling idea per piece, a fixed observer camera or a frontal face held for minutes, natural and practical light, the event kept off-screen and carried by a separate soundtrack). English, with sources, crew credits and a frame study of nine works (five music videos and commercials measured for shot length, four feature trailers for framing and light); the contact sheets stay outside the repository. Registered in the skill's lists, the lens picker, the intake list and the evals.
+- Director style `24_cunningham.md` (Stefan): Chris Cunningham (picture cut to the track to the frame, one wrong body, face or machine made practically in an ordinary cold place, one monochrome hue per piece, held passages and bursts on the beat). English, with sources, crew credits and a frame study of six works with measured shot lengths; the contact sheets stay outside the repository. Registered in the skill's lists, the lens picker, the intake list and the evals.
+
 ## [3.1.2-mediavibe] - 2026-12-19
 
 ### Added
