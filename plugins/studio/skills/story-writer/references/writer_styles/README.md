@@ -43,13 +43,14 @@ result (`studio:director`, `director_styles/example_comparisons.md`):
 Same situation, same length, same exit; people, object and place are the lens's choice. A lens built on length
 (Tarantino's stretch) keeps the two-page limit and shows the stretch in miniature: the length rule wins.
 
-**Variety rule.** Each example differs from the others in relationship, age pair, object kind, door state, place,
-who wins and how the scene turns. No two share a line, a costume detail or a flat number. None turns on a confession
-by a number, and none sets the object down at the turn. Check the table below before changing an example or adding
-a new one.
+**Worked examples.** Each module's example shows its own lens at its most natural; it need not differ from every
+earlier example (that requirement was dropped on 2026-12-24 because it made the later examples contrived). It shares
+no line with another example, does not turn on a confession by a number, and does not set the object down at the
+turn. The table below records what each example uses, as a reference, not as a list of things that are taken.
 
-The same holds when several lenses write to one brief (a blind test, or a writer comparing lenses): the proof beats
-differ too. Not every scene ends on a signed paper or the lights coming back, and not every scene writes a clock
+**Variety rule.** When several lenses write to one brief (a blind test, or a writer comparing lenses), the scenes
+differ in relationship, age pair, object, place, who wins and how they turn (the spine first: `../spine-choice.md`),
+and the proof beats differ too. Not every scene ends on a signed paper or the lights coming back, and not every scene writes a clock
 time on the page; a habit shared by most lenses is house style, not the writer's. Vary the kind of place within the brief and the
 kind of turn too: not every lens decides on a silent act or a word written on an object, and not every scene ends on
 a wordless gesture. Vary the outcome too: in a set of five, someone may lose and something may end sour, as the
