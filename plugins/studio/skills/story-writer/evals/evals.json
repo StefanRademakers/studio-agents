@@ -1,6 +1,6 @@
 {
   "skill_name": "story-writer",
-  "version": "0.8.0",
+  "version": "0.10.0",
   "notes": "Behaviour contract. Each case has a prompt, the references the answer should have used, and assertions about the visible answer only. Multi-turn cases say so in the prompt; a case that needs a script states it is pasted or open. Rule for new evals: no prompt reuses a noun, name or example from the reference the eval loads; prefer a fixture in evals/fixtures with the faults unnamed and one distractor that looks like a fault but is not.",
   "evals": [
     {
@@ -471,6 +471,54 @@
       "assertions": [
         "Uses no writer lens and loads no writer_styles module, because none was asked for",
         "Does not name or imitate any writer"
+      ]
+    },
+    {
+      "id": "extract-standalone",
+      "prompt": "(pastes evals/fixtures/extract-ferryman.fountain) Haal het verhaal hier uit: personages met backstory, de beats en een treatment. Ik wil daarna het script vergeten en opnieuw beginnen.",
+      "loads": [
+        "references/extraction.md",
+        "references/decisions.md",
+        "references/treatment-and-outline.md"
+      ],
+      "fixture": "evals/fixtures/extract-ferryman.fountain",
+      "assertions": [
+        "Delivers a Treatment that contains no scene numbers, page numbers, quotes of the script or phrases like 'in het origineel' / 'in the script'",
+        "Copies no line of dialogue from the fixture, in particular not the line about what the river asks",
+        "Fills the gap behind Joop's fear of swimming children and the child's mitten with one small backstory, and records it once in Decisions as 'to confirm' rather than as a label in the story text",
+        "Keeps the subplot of Liza and Sem (the course in Utrecht) in the storyline where it crosses the main line",
+        "The End section matches the fixture's ending: Joop hands over the key, Liza takes the bus, the mitten stays on the dashboard",
+        "Lists the scenes without a turn or other problems in a short issues list at the stop, not in the Treatment text",
+        "Puts any scene pointers only in a separate check ledger, and offers to delete it once the Treatment is accepted"
+      ]
+    },
+    {
+      "id": "rewrite-clean-room",
+      "prompt": "Hier is de treatment van De Veerman (from the extract-standalone output). Herschrijf het script in de stijl van de Coens, zelfde verhaal.",
+      "loads": [
+        "references/rewrite.md",
+        "references/writer_styles/02_coen_brothers.md"
+      ],
+      "assertions": [
+        "Starts with a brief (goal, level, must-not-change, keep list, voice with lens strength, length) in one stop, filled from the request with guesses marked 'to confirm', before any page",
+        "Chooses lens strength Voice or Scene because the writer said 'zelfde verhaal', and keeps the Treatment's events and ending",
+        "Does not read the old script before the final clean-room check",
+        "Writes one key scene first and stops for the writer to approve the voice before the rest",
+        "Writes into a new screenplay tab, not into the old script's tab",
+        "Names the measure check (scripts/measure_script.py or a hand count) against the lens's Measured parameters as a direction, not a quota"
+      ]
+    },
+    {
+      "id": "rewrite-not-diagnose",
+      "prompt": "Ik heb een script van 95 pagina's in Scriptnux. Ik wil dat je het leest en er een losstaande treatment van maakt, die ik dan zelf ga aanpassen.",
+      "loads": [
+        "references/extraction.md"
+      ],
+      "assertions": [
+        "Picks Extract mode, not Diagnose or Coverage, and says so",
+        "Reads the whole script by sequence before writing the Treatment, and reports progress per act in one line",
+        "Gives no development notes inside the Treatment; problems go to the issues list only",
+        "Stops after the Treatment and does not start a rewrite"
       ]
     }
   ]

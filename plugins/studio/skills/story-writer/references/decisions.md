@@ -17,6 +17,7 @@ in a note on the first paragraph of the script.
 | `rejected` | the writer said no; you never offer it again |
 | `superseded by <date, stage>` | replaced by a later decision |
 | `on hold` | depends on a decision that is being reconsidered |
+| `open (by design)` | an uncertainty the story is built on, kept open on purpose (Extract); what it hangs on |
 
 Add `(client)` when the decision is the client's, not the writer's. A note the writer heard and overruled is a
 `stands` line with `(note heard: <the note in five words>)`; you do not raise it again.
@@ -53,8 +54,10 @@ Add `(client)` when the decision is the client's, not the writer's. A note the w
 |---|---|
 | Logline, Premise, Characters, Beginning, Middle, End | the template's own headings |
 | World rules | when the story has a world or threat rule of its own: each rule with its limit and cost (`world-building.md`) |
-| Facts and checks | any story: every fact, procedure, claim or legal line marked `true`, `family lore`, `to verify` (with who checks it) or `invented` (`true-stories.md`) |
+| Form | Extract only: how the story is told where that carries meaning (`extraction.md`) |
+| Facts and checks | any story: every fact, procedure, claim or legal line marked `true`, `family lore`, `to verify` (with who checks it) or `invented` (in an extracted fiction, a fact the story itself sets is `story`, not `invented`) (`true-stories.md`) |
 | Ledger | plants and payoffs, the knowledge table, the clue matrix (mysteries, twists), and for any plan, crime or countdown the plan and timeline table: minute, who is where, what each carries (`treatment-and-outline.md`) |
+| Issues | Extract only: problems found in the old script, until a rewrite solves them |
 | Decisions | the lines above, newest last; unchosen loglines as `not chosen` lines |
 | For the director | the handoff table (`handoff.md`) |
 

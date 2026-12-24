@@ -55,6 +55,15 @@ All text in this skill is written fresh. These sources shaped the topics and the
 - John August and Craig Mazin, Scriptnotes (episode topics on set pieces, supporting characters, one-room films);
   StudioBinder on villain arcs (belief, wound, escalation, point of no return).
 
+## Extraction and rewrite
+
+Reader and analyst practice (read straight through, then scene by scene; neutral synopsis; only what is on the page);
+the reverse outline as the first step of a major revision (Jenna Avery, Final Draft); the Story Grid scene
+spreadsheet (value shift and turning point per scene); "but / therefore" between beats (Trey Parker and Matt Stone);
+the script supervisor's story-day breakdown; the WGA definitions of treatment, rewrite and polish (2020 MBA);
+John August on rewriting a major overhaul from a blank page and on rewriting goal by goal; staff writers matching a
+showrunner's voice. Notes with links: `_references/screenwriting/notes/F_extraction_and_rewrite.md` (outside the repo).
+
 ## The plan
 
 `MediaVibeAgents/docs/story-writer-plan.md` (2026-12-20, with the critic's changes) is the design this skill

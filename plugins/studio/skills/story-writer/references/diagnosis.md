@@ -180,4 +180,6 @@ opponent in act one; dialogue that will not come may be an unclear want.
 
 Fill stages 1 to 5 backwards from the pages: premise, logline, characters, structure and beats as the draft
 actually has them (not as it should). The difference between what it has and what it needs is the revision list.
-Do not rewrite anything before the writer agreed the list.
+Do not rewrite anything before the writer agreed the list. When the writer wants the story out of the script as a
+document of its own, or a new draft from it with the old pages closed, that is Extract (`extraction.md`) and Rewrite
+(`rewrite.md`), not this.

@@ -7,13 +7,13 @@ description: >-
   request, and gives development notes or studio-style coverage on an existing draft. Knows feature
   (Hollywood) craft, television (pilots, act-outs, series bibles, vertical drama), genre, and the different
   craft of short films, commercials and branded films, true stories and adaptations, genre playbooks, optional
-  writer lenses (Gilligan, the Coens, Sorkin, Tarantino, Zemeckis and Gale), and what AI video can
+  writer lenses (a library of named screenwriters by genre, listed in writer_styles/README.md), and what AI video can
   produce. Stops after every stage so the writer chooses. Use for: ik heb een idee, verken dit idee, wat als,
   korte film schrijven, verhaal ontwikkelen, logline, premise, personages, world building, story bible,
   series bible, pilot, structuur, beat sheet, treatment, step outline, scène schrijven, dialoog, in de stijl van een schrijver, script
-  feedback, coverage, diagnose dit script, commercial script, waargebeurd verhaal, story development.
+  feedback, coverage, diagnose dit script, script uitlezen naar treatment, herschrijven vanaf de treatment, commercial script, waargebeurd verhaal, story development.
 metadata:
-  version: "0.8.0"
+  version: "0.10.0"
 ---
 
 # MediaVibe Story Writer
@@ -50,10 +50,13 @@ Never: jump from idea to pages unless the writer asks ("write it all"); put came
 | Diagnose | a draft, "wat vind je ervan", notes from others | notes only: symptom, cause, directions | `diagnosis.md`; pacing `rhythm-and-breath.md`, act two or ending `middles-and-endings.md`, a series `series-arcs.md` |
 | Coverage | "hoe leest een reader dit", a fund, a competition | the report and the next steps, no story alternatives | `coverage.md` |
 | Coach | the writer writes everything | open questions and diagnosis, no own text | `diagnosis.md` |
+| Extract | a finished script to take apart: "haal het verhaal eruit", characters and backstories, beats, a treatment of an existing script | a standalone Treatment with no references to the script, the gaps filled as `to confirm` | `extraction.md` |
+| Rewrite | a new draft from a Treatment, the old pages closed: "herschrijf het", "in de stijl van" for a whole script | the brief, then one act per stop | `rewrite.md`, the lens if named |
 | Write it all | "doe alles", "geen stops" | one pass through all stages, choices "to confirm", one summary at the end | below |
 
 Diagnose and Coach change nothing; a rewrite is a switch to Write, and a fix that needs a story choice waits for the
-writer's pick. In Write it all, still go stage by stage, reject the most familiar option out loud, run the full
+writer's pick. In Write it all, still go stage by stage, reject the most familiar option out loud (the spine: B or C
+from `spine-choice.md`, `to confirm`), run the full
 specificity protocol on key scenes and the cliché pass and self-pass on all of them. The scene card is for key
 scenes only; the rhythm check runs once, at the step outline. The result is the script plus one summary: the
 premise and logline, the choices made `to confirm` (one line each), the logic pass findings, the rhythm line and the
@@ -80,7 +83,7 @@ biggest weakness; everything else goes into the Treatment (without Scriptnux: af
 | Real people or events, or an existing book or film | add `true-stories.md` |
 | A series of shorts or episodes with arcs over them (an animated series) | `series-arcs.md` with `short-film.md` or `television.md` |
 | Comedy in any form | add `comedy.md` |
-| A writer's style named ("in de stijl van", "schrijf het als") | add one lens from `writer_styles/` (`README.md` there lists them and how a lens works); only on request |
+| A writer's style named ("in de stijl van", "schrijf het als") | add one lens from `writer_styles/` (`README.md` there lists them and how a lens works); only on request; the spine choice first (`spine-choice.md`) unless a spine is agreed |
 | Any form, once the leading genre is named (stage 1) | add its playbook in `genres/` (`genre.md` lists them); read it again at stages 5 and 7 and in Diagnose |
 
 The feature stage list scaled down is the most common mistake in a short. Re-pick the track when a stage changes the
@@ -95,6 +98,10 @@ stage ("zet de boog op", "maak de beats") or brings a clear situation goes to th
 choices yourself as `to confirm` and ask at most the one real choice that stage has. Stages 3 and 4 swap when the world shapes the people; stage 4 is one line for a
 realistic story, unless it has a threat or rule of its own (a haunting, a curse, a game): then the rules with their
 limits and costs, under `World rules` in the Treatment. A spot of 60 seconds or less has three stops: idea and premise, beats and script, polish.
+
+At stage 1, and before the first page when a brief goes straight to a scene, offer the **spine choice**: the
+default backbone named, then three spines (who wins, what changes, how it ends) for the writer to pick, mix or replace
+(`spine-choice.md`). Skip it when the writer already gave the spine.
 
 | # | Stage | Short film | Feature / episode | Reference |
 |---|---|---|---|---|
@@ -177,8 +184,8 @@ changes. Format, statuses and edge cases: `decisions.md`.
 
 ## References
 
-`exploration.md` · `premise-and-logline.md` · `characters.md` · `world-building.md` · `structure.md` · `genre.md` (playbooks in `genres/`) · writer lenses in `writer_styles/` ·
+`exploration.md` · `premise-and-logline.md` · `characters.md` · `world-building.md` · `structure.md` · `genre.md` (playbooks in `genres/`) · `spine-choice.md` · writer lenses in `writer_styles/` ·
 `television.md` · `series-arcs.md` · `short-film.md` · `commercial.md` · `comedy.md` · `true-stories.md` ·
-`treatment-and-outline.md` · `rhythm-and-breath.md` · `middles-and-endings.md` · `scenes-and-dialogue.md` · `format-norms.md` · `diagnosis.md` · `coverage.md` (template
+`treatment-and-outline.md` · `rhythm-and-breath.md` · `middles-and-endings.md` · `scenes-and-dialogue.md` · `format-norms.md` · `diagnosis.md` · `extraction.md` · `rewrite.md` (scripts: `../scripts/measure_script.py`, `../scripts/overlap_check.py`) · `coverage.md` (template
 `../assets/coverage-template.md`) · `decisions.md` · `ai-producibility.md` · `scriptnux-landing.md` · `handoff.md` ·
 `sources.md`, all in `references/`.
