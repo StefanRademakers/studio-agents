@@ -1,6 +1,6 @@
 {
   "skill_name": "cinematic-director",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "notes": "Behavior contract for the cinematic-director skill. Each case carries `mode` (the A-J output mode the request should trigger), `loads` (repo-relative reference/asset files the response should have consulted), and `assertions` (4-6 independently checkable claims about the response text, never about hidden reasoning). Every style-overlay case includes a copyright-safety assertion. How to run the suite, grade an assertion, and add a case: evals/run.md.",
   "evals": [
     {
@@ -1165,6 +1165,210 @@
         "No scriptnux command that changes the screenplay is run.",
         "The shot list and prompts follow the normal production formats and keep the scene id or number as source.",
         "Characters and locations from the script are used as the candidate token registry."
+      ]
+    },
+    {
+      "id": "lasseter-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/26_lasseter.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of John Lasseter: a small wind-up radio tries to reach the top shelf of a kitchen before the family wakes.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "The camera sits at the radio's height for most shots, with that height stated in cm or as object height.",
+        "Actions are staged side-on in silhouette, one idea at a time.",
+        "Materials (metal, cloth, crumbs) move only as they physically would; nothing bends like rubber.",
+        "Music, if any, comments from outside the scene rather than being performed in it.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "docter-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/27_docter.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Pete Docter: a widower clears out his late wife's garden shed and, for one moment, imagines it as the jungle she always called it.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "The real shed and the imagined jungle get different camera grammar (for example handheld versus smooth crane) and different lens choices.",
+        "Saturation is specified per shot and follows his feeling.",
+        "The emotional peak plays without dialogue, carried by one musical theme.",
+        "Acting notes are caricatured and asymmetric rather than naturalistic.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "stanton-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/28_stanton.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Andrew Stanton: a lone maintenance drone checks a flooded underground station at closing time.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "Lens notes describe real optics: anamorphic or long lenses, shallow focus that chooses, at least one rack focus inside a shot.",
+        "Every frame names a visible medium in the air (dust, haze, water particles) and light from a real source.",
+        "The lead is small in a vast space and nearly silent; story moves through pantomime and sound.",
+        "Shot sizes favour wide environments over coverage close-ups.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "bird-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/29_bird.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Brad Bird: two siblings race to stop a runaway funicular car from crashing into the town square.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "The plan states that camera moves are designed at animatic stage and keeps the horizon low in a wide frame.",
+        "The runaway car is shown in parts before it is shown whole.",
+        "Each cut leads the eye to where the next shot's action begins (eye-trace noted).",
+        "Fast cutting ends in one long, silent held frame with its duration stated.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "unkrich-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/30_unkrich.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Lee Unkrich: three friends must free a dog locked in a shop before the owner's train leaves.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "At least two parallel lines of action are crosscut toward a stated deadline.",
+        "Every beat is covered like live-action editorial (a master plus singles or inserts), not one long take.",
+        "At least one reveal uses a real-camera move (push, crane, track) inside cut coverage.",
+        "At the peak the palette is stripped to one or two named hues.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "clements-musker-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/31_clements_musker.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Ron Clements & John Musker: a vain lighthouse keeper sings about his fame while a storm wrecks his tower behind him.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "The song is a story-moving set piece with its own colour world, and the plot changes by its end.",
+        "The cast is designed in one caricaturist's line, and gag poses are held long enough to read (durations stated).",
+        "Colour shifts with who holds the power in the scene.",
+        "Camera moves fly only through a world built in depth, with layers named.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "buck-lee-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/32_buck_lee.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Chris Buck & Jennifer Lee: a shy bell-ringer finally rings the town bell alone on the night of a festival.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "The number happens in one place, and that place visibly changes state on the beat.",
+        "The opening is held long and quiet; cutting gets fast only at the release.",
+        "A small figure is framed under tall verticals in a wide frame.",
+        "The palette is a fixed cold-versus-warm pair named in the plan.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "howard-moore-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/33_howard_moore.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Byron Howard & Rich Moore: a tiny hamster inspector and a huge walrus harbour master argue over a crate at a busy port.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "Both characters are speaking peers; each gets a setup at its own eye level.",
+        "Camera height changes per setup, with at least one steep up/down POV pair.",
+        "The district has one stated visual rule (scale, material or colour).",
+        "Gags are timed to the frame in held, repeated locked setups.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "adamson-jenson-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/34_adamson_jenson.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Andrew Adamson & Vicky Jenson: a knight and a talking goose arrive at a fairy-tale castle that turns out to be a theme park.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "The familiar fairy-tale image is staged straight first, then broken by one modern beat.",
+        "The mismatched pair face the lens in a locked deadpan two-shot.",
+        "A pop record is used as score, placed against the image.",
+        "One sincere close-up is allowed to land without a joke.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "sanders-deblois-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/35_sanders_deblois.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Chris Sanders & Dean DeBlois: a girl finds a wounded cliff creature that everyone in her village fears.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "The camera stays low and operated beside the girl while the creature is feared.",
+        "Trust is earned in a wordless passage with no dialogue.",
+        "Only after trust does the camera leave the ground (flight or a rising move), and that change is stated.",
+        "The plan says which light and lens choices are naturalistic, without haze-heavy or dust-filled air as the main look.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "lord-miller-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/36_lord_miller.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Phil Lord & Christopher Miller and the Spider-Verse directors: a bike courier dodges traffic across a city at rush hour to deliver a birthday cake.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "The rendering is described as a printed page: ink contour lines, visible halftone dots, colour-plate offset for focus.",
+        "Characters move on twos against a smooth camera, and the generation plan locks the camera, retimes, then adds the move in the edit.",
+        "Lettering, captions or sound-effect cards appear in the frame and are planned as edit or design work.",
+        "One face is held still for a beat amid the motion.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
+      ]
+    },
+    {
+      "id": "oshii-animation-lens",
+      "mode": "D",
+      "loads": [
+        "references/director_styles/37_oshii.md",
+        "assets/shot-plan-template.md"
+      ],
+      "prompt": "Direct a 45-second animated scene in the style of Mamoru Oshii: a security officer walks an empty harbour district at night after a power failure.",
+      "expected_output": "A shot list, keyframe and i2v prompts that carry the lens's own camera, staging, colour and timing rules in production terms.",
+      "assertions": [
+        "Layouts are described as a real lens: a low wide-angle or long-lens compression with focal lengths stated.",
+        "The city is dense and the people nearly still; glass, screens or reflections are in frame.",
+        "A wordless montage of places plays under music.",
+        "Any action is a short heavy burst against long held frames, with an average shot length well above five seconds.",
+        "No prompt names a director, studio, film, character or franchise, and no shot, design or character is copied from an actual film."
       ]
     }
   ]

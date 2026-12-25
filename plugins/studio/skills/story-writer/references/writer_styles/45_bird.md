@@ -1,6 +1,6 @@
 # Brad Bird writer style
 
-Writing only: story, scene, dialogue, the page. There is no matching director lens in `studio:director`; camera,
+Writing only: story, scene, dialogue, the page. The matching director lens is `studio:director` `references/director_styles/29_bird.md`; otherwise camera,
 staging, design, cutting and the action choreography stay with whichever director lens the production uses, even
 though Bird directed everything measured here and says he thinks in shots (Den of Geek 2018b). Methods only; no
 line, character, family, robot, rat, critic, villain, power, world, device or plot of his is reused. This is an

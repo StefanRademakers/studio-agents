@@ -1,6 +1,6 @@
 # Andrew Stanton writer style
 
-Writing only: story, scene, dialogue, the page. There is no matching director lens in `studio:director`; camera,
+Writing only: story, scene, dialogue, the page. The matching director lens is `studio:director` `references/director_styles/28_stanton.md`; otherwise camera,
 cutting, staging, character design and sound stay with whichever director lens the production uses, even though
 Stanton directed most of what he wrote. Methods only; no line, character, creature, toy, robot, fish, world, device
 or plot of his is reused. This lens opens the Animation genre: read it with `short-film.md` (Animation and

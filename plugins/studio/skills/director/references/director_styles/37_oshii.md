@@ -8,9 +8,9 @@ description: For learning and transferring Mamoru Oshii's method as a director o
 
 Load this file when the user names "Mamoru Oshii" or asks for adult, cinematic 2D animation in which the camera behaves like a real lens, the city tells the story, the people barely move, and the film stops for a wordless passage of streets, water and weather under music.
 
-Written in English. This lens covers the picture side only: layout, virtual camera, staging, timing, colour, editing, sound and performance. The numeric values below are working prescriptions derived from published sources, crew interviews, published shot counts and a frame study of five official or distributor trailers, not figures Oshii has stated himself unless the source list says so. No official continuous clip was available, so no shot lengths were measured from picture; the average shot lengths come from published shot counts, and the trailers were studied for framing, palette and light only. Virtual focal lengths in mm are prescriptions read from that frame study: his layouts imitate lenses, but no source gives a mm figure.
+Written in English. This lens covers the picture side only: layout, virtual camera, staging, timing, colour, editing, sound and performance. The numeric values below are working prescriptions derived from published sources, crew interviews, published shot counts and a frame study of five official or distributor trailers, not figures Oshii has stated himself unless the source list says so. The average shot length comes from the one published shot count of a Production I.G feature (Patlabor 2) and covers the whole film; which values are frame study only is listed under Sources.
 
-Keep the collaborators apart. On the films used here, character design and animation direction belong to Hiroyuki Okiura (Ghost in the Shell, 1995, and Innocence) and Kazuchika Kise (animation director on Patlabor 2, who corrected every layout); art direction and the painted colour of the cities to Hiromasa Ogura (Patlabor 2, Ghost in the Shell); music to Kenji Kawai; the lead layout work on Patlabor 2 to Takashi Watabe, with Satoshi Kon among six layout artists; the 3D work on Innocence and The Sky Crawlers to Polygon Pictures; the studio, for every animated feature since 1989, is Production I.G; the world and characters of Ghost in the Shell come from Masamune Shirow's manga. What this file calls Oshii's is what he asked for, chose or wrote about: the layout system, the lens rule, low angles, density, stillness, noise, the montage and the instruments. Faces, line quality and background painting are his collaborators' craft working to his brief.
+Keep the collaborators apart. On the films used here, character design and animation direction belong to Hiroyuki Okiura (Ghost in the Shell, 1995, and Innocence) and Kazuchika Kise (animation director on Patlabor 2, who corrected every layout, and animation director with Okiura on Ghost in the Shell); sequence direction on Patlabor 2 to Toshihiko Nishikubo; art direction and the painted colour of the cities to Hiromasa Ogura (Patlabor 2, Ghost in the Shell); music to Kenji Kawai; the layouts of Patlabor 2 to six layout artists, among them Takashi Watabe (chief layout per Animetudes) and Satoshi Kon; the 3D work on Innocence and The Sky Crawlers to Polygon Pictures; the studio, for every animated feature since 1989, is Production I.G; the world and characters of Ghost in the Shell come from Masamune Shirow's manga. What this file calls Oshii's is what he asked for, chose or wrote about: the layout system, the lens rule, low angles, density, stillness, noise, the montage and the instruments. Faces, line quality and background painting are his collaborators' craft working to his brief.
 
 ## Lens in one line
 
@@ -31,9 +31,9 @@ Draw every layout as if a real lens had photographed it, fill the world with inf
 - Not Adamson & Jenson: their 3D comedy runs on fast pop timing, expressive faces and parody. Here there is no joke in the frame; the humour of the source is removed.
 - Not Sanders & DeBlois: both put aircraft or flying creatures in the sky. Their flight camera sweeps and soars with the character for exhilaration; here flight is cold and documentary, the sky an indifferent "heavenly" field and the pilot's face still.
 - Not Lord & Miller / the comic-print look: that look shows its graphic surface (halftone, offset print, mixed frame rates, comic panels). Here the surface hides itself behind photography: lens distortion, filters between layers, halation around lights, as if shot on film.
-- Not Glazer ([25](25_glazer.md)): both hold still and let sound carry meaning. Glazer's camera is a hidden observer with deep focus and no design; here every frame is designed in layout, dense with information, and lensed for effect (fisheye unease, telephoto compression).
-- Not Villeneuve ([11](11_villeneuve.md)): both are slow, monumental and cold. Villeneuve empties the frame to a few large shapes; here the frame is crowded with signage, wires, water and reflections, and the montage is cut to music.
-- Not Tarkovsky ([08](08_tarkovsky.md)): water, dogs and long stillness overlap. Tarkovsky moves the camera in long continuous takes; here stillness is held inside an ASL of about 8 to 11 seconds and broken by montage and screens.
+- Not Glazer ([25](25_glazer.md)): both hold still, design every frame and let sound carry meaning. Glazer uses fixed rigs at roughly eye level on normal lenses (21-50mm), available light and sparse frames; here the camera is low, the lens distortion is pushed (14-24mm bulge, 135-200mm flattening), there is glass or a reflection in the foreground, the halation is painted, and the background is crowded.
+- Not Villeneuve ([11](11_villeneuve.md)): both are slow, monumental and cold. Villeneuve empties the frame to a few large shapes and moves slowly and continuously through large sets; here the frame is crowded with signage, wires, water and reflections, the camera is locked with at most one pan or tilt, and the montage is cut to music.
+- Not Tarkovsky ([08](08_tarkovsky.md)): water, dogs and long stillness overlap. Tarkovsky moves the camera through long takes at eye level on normal or medium lenses; here the frame is locked, the distortion comes from the lens, and stillness sits inside a whole-film ASL of about 7.5 to 8 seconds, broken by montage and screens.
 
 ## Core style keywords
 
@@ -51,8 +51,8 @@ Layout as camera, lens emulation, wide-angle low angle, telephoto compression, f
 
 - **The layout is the camera.** In his production notes for Patlabor 2 the layout fixes the angle of view, perspective, lens, framing and brightness of every cut, and that stage got twice the time of animation. Background and characters are drawn together, precisely, on one large sheet for each cut before key animation. Write the layout decision first in every Step 7 row.
 - **A real lens, not a perspective grid.** He argues that images that do not "go through a lens" lack immersion, however exact their perspective. Prescribe a virtual focal length per shot and draw its distortion: wide-angle bulge at the edges, telephoto flattening, a fisheye for anxiety (he used extreme wide-angle distortion in a convenience-store shot for a "strange sense of anxiety").
-- **Low camera.** Kise recalls Oshii often asking for the camera to be lowered further after layout checks; a low wide-angle view makes space larger and deeper. Default the camera to knee or waist height, looking slightly up at figures with buildings, ceilings or sky behind them. Avoid a frame where the sky alone fills the background: Oshii called that weak.
-- **Two lens families, kept apart by intent:** wide-angle low for rooms, alleys and figures against towers (prescription 14-24mm equivalent); long-lens for streets, crowds, convoys, helicopters and faces in compression (85-200mm equivalent). Normal lenses are rare.
+- **Low camera.** Kise recalls (on Ghost in the Shell) Oshii often asking for the camera to be lowered further after layout checks; a low wide-angle view makes space larger and deeper. Default the camera to knee or waist height, looking slightly up at figures with buildings, ceilings or sky behind them. Avoid a frame where the sky alone fills the background: Oshii called that weak.
+- **Two lens families, kept apart by intent:** wide-angle low for rooms, alleys and figures against towers (prescription 14-24mm equivalent); long-lens for streets, crowds, convoys, helicopters and faces in compression (85-200mm equivalent); a 50mm equivalent for the frontal face and for screen and monitor inserts, and for normal mediums of seated people in rooms.
 - **Reflections and screens inside the frame.** Frame people through glass, in shop windows, puddles and car windows, or as images on monitors and CCTV. Layout artist Takeuchi said reflection shots roughly doubled the drawing and shooting work; budget them as such.
 - **The camera barely moves.** Most cuts are locked; movement is a slow pan across a dense painted background, a slow vertical tilt up a tower, a multiplane drift through layers, or a top-down descent into the city. Rapid moves are kept for short action bursts.
 - **The frontal face.** A frontal, centred face with the right layout can carry the scene with almost no animation (his note on a frontal close-up in Patlabor 2); use it for the key line of a scene.
@@ -77,8 +77,8 @@ Layout as camera, lens emulation, wide-angle low angle, telephoto compression, f
 
 ## Editing rhythm
 
-- Long holds inside a moderate cutting rate. Published shot counts give about 7.8 seconds per shot for Patlabor 2 (872 shots in 113 minutes) and about 10.7 seconds for Angel's Egg (about 400 shots in 71 minutes, roughly a third of a typical animated film of its time).
-- One wordless montage per film of about two minutes, set to music: the city, canals, crowds, signs, water, mannequins in windows, the lead seen once in passing. Dialogue fades out before it; the music takes over.
+- Long holds inside a moderate cutting rate. Patlabor 2 has 872 shots in 107 to 113 minutes depending on the source, about 7.4 to 7.8 seconds per shot over the whole film, montage and action included; a held shot runs about 7 to 10 seconds. For a very still, nearly wordless piece the ASL can go to about 10 seconds: Angel's Egg, context only (other studio), has about 400 shots in 71 minutes.
+- One wordless montage per film of about two minutes, set to music: one place per shot (streets, water, signs, machines, weather), the lead seen once at most. Dialogue fades out before it; the music takes over.
 - Alternate long held passages with cross-cut bursts: a short action sequence of quick cuts (under 2 seconds, prescription), then back to stillness.
 - Cut to screens and footage: news on a monitor, CCTV, a targeting display; let a story event arrive as an image on a screen.
 - Cyberspace or data passages are short: Okiura recalls the policy that it is better to go through them quickly than to overdo them.
@@ -105,7 +105,7 @@ Layout as camera, lens emulation, wide-angle low angle, telephoto compression, f
 
 ```yaml
 style_id: oshii
-lens_kit_mm: [14, 18, 24, 85, 135, 200]   # virtual equivalents; frame-study prescription. 14-24 wide-angle low on rooms, alleys, figures against towers; 85-200 long-lens street, crowd, convoy and face compression; normal lenses rare. Fisheye allowed once per sequence for unease.
+lens_kit_mm: [14, 18, 24, 50, 85, 135, 200]   # virtual equivalents; frame-study prescription. 14-24 wide-angle low on rooms, alleys, figures against towers; 50 frontal face, screen and monitor inserts, seated mediums; 85-200 long-lens street, crowd, convoy and face compression. Fisheye allowed once per sequence for unease.
 camera:
   prefer: ["locked layout with a designed virtual lens", "low camera looking slightly up, building or ceiling behind", "long-lens compression of street, crowd or traffic", "frame through glass, puddle, window or monitor", "slow pan or tilt across a dense painted background", "top-down descent into the city", "frontal centred face for the key line", "a cut of birds, rain or a passing train as noise"]
   avoid: ["sky alone filling the background", "constant character-following moves", "sweeping heroic flight camera", "bouncy cartoon camera shake", "eye-level flat coverage with no lens character", "fast moves outside action bursts"]
@@ -130,7 +130,7 @@ palette:
   saturation: "low to moderate; accents moderate"
   contrast: "moderate in day, high at night"
 editing:
-  avg_shot_length_s: "about 8-11 overall (published shot counts: 7.8 Patlabor 2, 10.7 Angel's Egg); 2-6 s inside a montage; under 2 s in action bursts (prescription)"
+  avg_shot_length_s: "about 7.5-8 for the whole film (Patlabor 2 count: 872 shots, 107-113 min); held shots 7-10; 2-6 s inside a montage; under 2 s in action bursts (prescription); up to about 10 overall for a very still, nearly wordless piece (Angel's Egg, context only)"
   transition_bias: ["hard cut", "cut to a screen or footage", "dialogue fade into a wordless music montage", "cut from stillness into a short action burst", "slow fade to black at the end of a passage"]
   coverage_style: "designed single angles from the layout sheet, not coverage; a scene is a sequence of lensed photographs"
 sound:
@@ -157,7 +157,7 @@ negative_prompt_adds: ["3D CGI render look", "large anime eyes", "chibi or carto
 4. Put one shot per scene through glass, a reflection or a screen.
 5. Add one cut of meaningless noise (birds, a train, rain on glass) per sequence.
 6. Plan one wordless montage of the place under music, about two minutes per feature or 15-30 seconds per short piece, with dialogue fading out before it.
-7. Hold a cutting rate of about 8 to 11 seconds; reserve quick cuts for one short, heavy, researched action burst.
+7. Hold the whole piece to an ASL of about 7.5 to 8 seconds, held shots 7 to 10 seconds; reserve quick cuts for one short, heavy, researched action burst.
 8. Choose the instruments before the shots, and mark where music is absent.
 
 ## Prompt templates
@@ -171,7 +171,7 @@ Layout per shot: virtual lens <mm equivalent> with <wide-angle bulge / telephoto
 Performance: near-neutral face, realistic adult proportions; one small movement per shot: <action>; elsewhere only <rain / reflections / signs> move.
 Noise: <birds / train / dog / rain on glass> at <shot>.
 Montage: <duration>, places <list>, dialogue fades at <point>, music: <instruments chosen first>.
-Edit: ASL about 8-11 s; action burst at <point>, cuts under 2 s; story event arrives on <a screen> at <shot>.
+Edit: whole-film ASL about 7.5-8 s, held shots 7-10 s; action burst at <point>, cuts under 2 s; story event arrives on <a screen> at <shot>.
 Output: shot list (number / duration / layout: lens mm, height, distortion / foreground / still action / what moves / palette register / sound or music / continuity anchors)
 ```
 
@@ -201,7 +201,7 @@ Function of the beat: the place has already decided; the city keeps going and sh
 - SH4, 3 s. Noise: a flock of pigeons lifts off the courtyard roof below, long lens, 200mm equivalent, through the rain. No meaning.
 - SH5, 7 s. Layout: insert, 85mm equivalent, her hand on the canvas bag strap; the hand rises toward the bell and stops 10 cm short. The doorbell's small amber light is the only warm accent.
 - SH6, 6 s. Layout: long lens, 135mm equivalent, from the opposite block across the courtyard: she turns and walks back along the walkway with the bag, compressed against rows of identical doors and lit windows. No dialogue; a television voice from another flat fades out.
-- SH7-SH11, 18 s, wordless montage under percussion and a high chorus. One place per shot, 3-4 s each: rain rings on the black canal under the block with a halo around a sodium light (60mm); a tram window with her reflection, the city sliding behind (35mm, slow lateral drift); mannequins in a shuttered shop window, wet glass (85mm); a lobby monitor showing a harbour weather report to nobody (50mm, locked); the crane she operates, lit, far across the harbour (200mm).
+- SH7-SH11, 18 s, wordless montage under percussion and a high chorus. One place per shot, 3-4 s each, no people: rain rings on the black canal under the block with a halo around a sodium light (85mm); a ferry ticket machine on the quay printing a ticket for no one (50mm, locked); the warning light on top of a harbour crane blinking through drizzle (200mm); a lobby monitor showing a harbour weather report to nobody (50mm, locked); the crane she operates, lit, far across the harbour (200mm).
 - SH12, 8 s. Layout: low, 18mm equivalent, the empty walkway at the door; the doorbell light still amber; rain. Fade to black, the chorus ends a beat later.
 
 Weak wording: `sad anime woman at a door in the rain, emotional, cinematic cyberpunk`. The model returns large eyes, a crying face, glossy 3D neon and a moving camera.
@@ -224,10 +224,10 @@ Researched 2026-12-25. Used for method only. Contact sheets (one frame every 2 s
 - Kise on background and characters drawn together per cut on one sheet, dense frames, lowering the camera after layout checks, less expressive faces, water sprays carrying blows: https://theghostintheshell.jp/en/feature/interview05_2
 - Okiura on the lead's eyes and anime design, Oshii's bodybuilder references, keeping cyberspace passages quick: https://theghostintheshell.jp/en/feature/interview11_2 and https://theghostintheshell.jp/en/feature/interview11_1
 - Patlabor 2 as a "layout film", layout getting twice the time of animation, lens emulation of telephoto and wide-angle, fisheye unease, stillness, 872 shots, Kon's layouts, Kawai's dread and the music over the occupation montage: https://animationobsessive.substack.com/p/life-under-martial-law
-- The Methods production notes read through Patlabor 2's cuts: layout fixes angle, lens, framing and brightness; the weak sky-only background; low-angle proportions; frontal face; filters and glass between layers; reflections doubling work; staff roles (Kise, Watabe, Kon, Takahashi): https://animetudes.com/2022/04/22/mobile-police-patlabor-2-the-movie/
+- The Methods production notes read through Patlabor 2's cuts: layout fixes angle, lens, framing and brightness; the weak sky-only background; low-angle proportions; frontal face; filters and glass between layers; reflections doubling work; staff roles (Kise, Watabe as chief layout, Kon, Takahashi): https://animetudes.com/2022/04/22/mobile-police-patlabor-2-the-movie/
 - Methods on storyboards carrying intent in every cut and birds as meaningless noise: https://www.pixivision.net/en/a/1679
-- Patlabor 2 staff (Takada design, Ogura art, Kise animation director, six layout artists, Okiura among key animators, Kawai music): https://www.animenewsnetwork.com/encyclopedia/anime.php?id=410
-- Ghost in the Shell 1995 credits (Okiura, Ogura, Watabe, Kawai, Shirai, Tanaka), 82 minutes, digital compositing, light built into the cels, Hong Kong model, Kawai's chorus, processed voices: https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)
+- Patlabor 2 staff (Takada design, Ogura art, Kise animation director, Nishikubo sequence director, six layout artists, Okiura among key animators, Kawai music; 107 minutes, against 113 on Wikipedia): https://www.animenewsnetwork.com/encyclopedia/anime.php?id=410
+- Ghost in the Shell 1995 credits (Okiura, Ogura, Watabe, Kawai, Shirai, Tanaka), 82 minutes, digital compositing, light built into the cels and Ogura calling the technique "very unusual", Hong Kong model, Kawai's chorus, processed voices: https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)
 - Ogura's colour from memory pushed further, lens-fog halation, Higami's black-and-white location photos, Kawai's instruments, chorus and ma: https://thequietus.com/?p=264520
 - Recurring motifs (mirrors, birds, basset hounds), the two-minute wordless montage with Kawai's music, slow rhythm after an action opening, removed humour, Production I.G as studio since 1989: https://en.wikipedia.org/wiki/Mamoru_Oshii
 - Innocence credits, Polygon Pictures 3D, the foundation still 2D, the music box recorded in a quarry, 98 minutes: https://en.wikipedia.org/wiki/Ghost_in_the_Shell_2:_Innocence

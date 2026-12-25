@@ -1,6 +1,6 @@
 # Chris Sanders and Dean DeBlois writer style
 
-Writing only: story, scene, dialogue, the page. There is no matching director lens in `studio:director`; camera,
+Writing only: story, scene, dialogue, the page. The matching director lens is `studio:director` `references/director_styles/35_sanders_deblois.md`; otherwise camera,
 light, design, music and cutting stay with whichever director lens the production uses, even though both men directed
 everything measured here and both came up through story boards. The pair is one module; where the solo work differs,
 it is named per man. Methods only; no line, character, creature, world, device or plot of theirs, their co-writers'

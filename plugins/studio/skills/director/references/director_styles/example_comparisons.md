@@ -130,6 +130,18 @@ Work backwards from what the scene is actually about, not from which director yo
 | A music-driven piece cut to the track; one uncanny body, face or machine in an ordinary cold place | Chris Cunningham |
 | What matters happens off-screen; a fixed camera watches ordinary behaviour while the sound tells the rest | Jonathan Glazer |
 | A structure the audience has to solve while it runs | Nolan |
+| Animation: a small hero in a big everyday world, materials that move only as they really would | John Lasseter |
+| Animation: an ordinary world and an invented one, each with its own camera and colour, the big feeling wordless | Pete Docter |
+| Animation: a nearly silent lead in a vast place, shot as if a crew had been there with real lenses | Andrew Stanton |
+| Animation: action the eye can follow cut to cut, then one long silent hold | Brad Bird |
+| Animation: suspense crosscut toward a deadline, colour stripped at the peak | Lee Unkrich |
+| Animation: songs as story set pieces, caricature, colour that flips with power | Clements & Musker |
+| Animation: one number in one place that changes state, a small figure under tall verticals | Buck & Lee |
+| Animation: a mixed-size cast of peers in one city, frame-timed gags in repeated setups | Howard & Moore |
+| Animation: a fairy tale staged straight and broken by one modern beat, deadpan pair, pop records | Adamson & Jenson |
+| Animation: trust earned wordlessly between a small lead and a feared creature, then flight | Sanders & DeBlois |
+| Animation: CG rendered as a printed page, characters on twos, lettering in the frame | Lord & Miller (Spider-Verse team) |
+| Animation: a dense city and near-still people, layout drawn as a real lens, a wordless montage | Mamoru Oshii |
 
 Two rules. **One lens at a time** — mixing produces incoherence, not fusion. And a lens is a starting position, not a cage: the module gives you the defaults, the scene tells you which one to break.
 

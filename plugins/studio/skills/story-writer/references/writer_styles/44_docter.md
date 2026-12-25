@@ -1,6 +1,6 @@
 # Pete Docter writer style
 
-Writing only: story, scene, dialogue, the page. There is no matching director lens in `studio:director`; camera,
+Writing only: story, scene, dialogue, the page. The matching director lens is `studio:director` `references/director_styles/27_docter.md`; otherwise camera,
 light, music, design and cutting stay with whichever director lens the production uses, even though Docter directs
 and boards what he co-writes. Methods only; no line, character, creature, world, device or plot of his, his
 co-writers' or Pixar's is reused. Genre: animation and family (`short-film.md`, Animation and children;
