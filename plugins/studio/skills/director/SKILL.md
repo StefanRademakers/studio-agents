@@ -2,15 +2,15 @@
 name: director
 description: >-
   MediaVibe's director, storyboard and previs skill for real productions (episodes, commercials,
-  films). Takes a rough story (verhaaltje), episode outline, script or brief to scenes, beat sheets,
-  decoupage / shot list with coverage, a production bible of @token assets (characters, locations,
-  props, object sheets) with global STYLE / LIGHT / CAMERA blocks, asset sheet prompts and a
-  token-based storyboard shot prompt list ready for Studio (Framenux prompt and direction blocks,
-  GenAI composer) and story.json, read from a Scriptnux screenplay when the story lives there. Also: director's book, blocking and staging, keyframe and
-  image-to-video prompts, sound and edit plans, continuity, QC and repair of failed generations, and
-  an optional named director's style lens (live-action and animation). Use for: van verhaal naar storyboard, beat sheet,
-  decoupage, shotlist, shot promptlist, storyboard met assets, character sheet / location plate /
-  object sheet, camera, blocking, continuity, "in the style of X", and AI video direction.
+  films). Takes a rough story (verhaaltje), outline, script or brief to scenes, beat sheets, decoupage /
+  shot list with coverage, a production bible of @token assets with global STYLE / LIGHT / CAMERA blocks,
+  asset sheet prompts and a token-based shot prompt list ready for Studio (Framenux prompt and direction
+  blocks, GenAI composer) and story.json, also from a Scriptnux screenplay. Also: director's book,
+  blocking, keyframe and image-to-video prompts, sound and edit plans, continuity, QC and repair of failed
+  generations, and an optional named director's style lens (live-action and animation). Use for: van
+  verhaal naar storyboard, beat sheet, decoupage, shotlist, shot promptlist, storyboard met assets,
+  character sheet / location plate / object sheet, camera, blocking, continuity, "in the style of X",
+  and AI video direction.
 license: MIT
 metadata:
   version: "3.2.0-mediavibe"

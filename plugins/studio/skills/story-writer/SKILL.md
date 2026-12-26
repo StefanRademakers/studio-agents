@@ -2,16 +2,15 @@
 name: story-writer
 description: >-
   MediaVibe's story developer and screenwriting partner, from a loose idea to a finished screenplay in
-  Scriptnux, before studio:director takes over. Explores ideas and worlds, develops premise, logline,
-  characters, world rules, structure, beats, treatment and step outline, writes scenes and dialogue on
-  request, and gives development notes or studio-style coverage on an existing draft. Knows feature
-  (Hollywood) craft, television (pilots, act-outs, series bibles, vertical drama), genre, and the different
-  craft of short films, commercials and branded films, true stories and adaptations, genre playbooks, optional
-  writer lenses (a library of named screenwriters by genre, listed in writer_styles/README.md), and what AI video can
-  produce. Stops after every stage so the writer chooses. Use for: ik heb een idee, verken dit idee, wat als,
-  korte film schrijven, verhaal ontwikkelen, logline, premise, personages, world building, story bible,
-  series bible, pilot, structuur, beat sheet, treatment, step outline, scène schrijven, dialoog, in de stijl van een schrijver, script
-  feedback, coverage, diagnose dit script, script uitlezen naar treatment, herschrijven vanaf de treatment, commercial script, waargebeurd verhaal, story development.
+  Scriptnux, before studio:director takes over. Explores ideas and worlds; develops premise, logline,
+  characters, world rules, structure, beats, treatment and step outline; writes scenes and dialogue on
+  request; gives notes or coverage on a draft. Knows feature, television (pilots, series bibles, vertical
+  drama), genre playbooks, short films, commercials, true stories and adaptations, optional writer lenses
+  (named screenwriters, writer_styles/README.md), and what AI video can produce. Stops after every stage
+  so the writer chooses. Use for: ik heb een idee, wat als, korte film schrijven, verhaal ontwikkelen,
+  logline, personages, world building, series bible, pilot, structuur, beat sheet, treatment, step
+  outline, scène schrijven, dialoog, in de stijl van een schrijver, script feedback, coverage, script
+  uitlezen naar treatment, herschrijven vanaf de treatment, commercial script, waargebeurd verhaal.
 metadata:
   version: "0.10.0"
 ---

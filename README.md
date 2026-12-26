@@ -14,15 +14,18 @@ Then type `/studio:` to see the skills (`/studio:director`, `/studio:sheets`, `/
 `/studio:image-prompts`). The plugin also adds the Studio connection: type `/mcp`, choose studio and sign in
 with your Studio account. Update later with `/plugin marketplace update mediavibe`.
 
-## Codex
+## Codex (CLI, IDE and the desktop app)
 
 ```
-node install-codex.mjs
-codex mcp add studio --url https://studio.stefanrademakers.nl/mcp
+codex plugin marketplace add StefanRademakers/studio-agents
+codex plugin add studio@mediavibe
 codex mcp login studio
 ```
 
-The skills are installed as `studio-director`, `studio-sheets` and so on. Run the first line again to update.
+The skills appear as `studio:director`, `studio:story-writer` and so on, the same names as in Claude, and the
+plugin adds the Studio connection; the last line signs in with your Studio account. Update later with
+`codex plugin marketplace upgrade mediavibe`. Without plugins, `node install-codex.mjs` copies the skills
+as `studio-<name>` and `codex mcp add studio --url https://studio.stefanrademakers.nl/mcp` adds the connection.
 
 ## Any other agent
 

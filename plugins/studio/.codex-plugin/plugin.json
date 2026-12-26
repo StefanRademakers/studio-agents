@@ -1,14 +1,21 @@
 {
   "name": "studio",
-  "version": "0.1.0",
-  "description": "MediaVibe Studio skills: direct a story to shots, prompts and the Framenux timeline; write prompts per generation model; make character, object and scene reference sheets; cinematic image prompts; build and review 3DNux games. Never submits paid generations on its own.",
+  "version": "0.20261226.1148",
+  "description": "MediaVibe Studio skills: develop and write a story from idea to screenplay in Scriptnux; direct a story to shots, prompts and the Framenux timeline; write prompts per generation model; make character, object and scene reference sheets; cinematic image prompts; build and review 3DNux games. Never submits paid generations on its own.",
+  "author": {
+    "name": "MediaVibe"
+  },
   "skills": "./skills/",
   "interface": {
     "displayName": "MediaVibe Studio",
-    "shortDescription": "Direct, prompt and make sheets for Studio",
-    "longDescription": "Six skills for MediaVibe Studio: studio:director (story or screenplay to shot list, assets, prompts and the Framenux timeline), studio:genai-helper (how each generation model wants its prompt, replacement with the acting kept, scene collection), studio:sheets (character, object and scene reference sheets), studio:image-prompts, studio:3d-game-create and studio:3d-game-review. Uses an existing Studio connection; does not install an MCP server and never submits paid generations on its own.",
+    "shortDescription": "Story to screen for Studio",
+    "longDescription": "Seven skills for MediaVibe Studio: studio:story-writer (idea to screenplay in Scriptnux), studio:director (story or screenplay to shot list, assets, prompts and the Framenux timeline), studio:genai-helper (how each generation model wants its prompt, replacement with the acting kept, scene collection), studio:sheets (character, object and scene reference sheets), studio:image-prompts, studio:3d-game-create and studio:3d-game-review. The published plugin also connects the hosted Studio MCP. Never submits paid generations on its own.",
     "category": "Productivity",
-    "capabilities": ["Read", "Write"],
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
     "defaultPrompt": "Use $studio:director to turn this story into a shot list and prompts."
-  }
+  },
+  "mcpServers": "./.mcp.json"
 }
